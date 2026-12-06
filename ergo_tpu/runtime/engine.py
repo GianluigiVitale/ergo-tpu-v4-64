@@ -991,6 +991,11 @@ class Engine(EngineClient):
         if spec:
             stats = self._read(p.out.spec_stats)
             rounds = int(self._read(p.out.rounds))
+            # S4 §6: correction drawn from P because rho_tau = 0 (expected 0). Read BEFORE the watchdog clock is
+            # cleared: _read re-arms _busy_since when it is None, and an armed clock on an idle engine fails it closed
+            # dispatch_deadline_s later (incident chat-s-20261206).
+            fb = getattr(p.out, "residual_fallback", None)
+            n_fb = int(self._read(fb).sum()) if fb is not None else 0
         self._busy_since = None
         if self._failed:
             return
@@ -1015,12 +1020,9 @@ class Engine(EngineClient):
                 self._fail(f"spec_decode self-check failed: {bad}")
                 return
             self._spec_account(p, counts, stats, rounds)
-            fb = getattr(p.out, "residual_fallback", None)
-            if fb is not None:                  # S4 §6: correction drawn from P because rho_tau = 0 (expected 0)
-                n_fb = int(self._read(fb).sum())
-                if n_fb:
-                    self.metrics.inc("ergo_spec_residual_fallback_total", n_fb)
-                    observe.log("spec_residual_fallback", count=n_fb)
+            if n_fb:
+                self.metrics.inc("ergo_spec_residual_fallback_total", n_fb)
+                observe.log("spec_residual_fallback", count=n_fb)
         for lane, h in p.snapshot.items():
             if self.lanes[lane] is not h:
                 continue          # request already finished/failed; stale output

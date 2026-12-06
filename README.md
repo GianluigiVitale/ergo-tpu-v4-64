@@ -115,8 +115,12 @@ scripts/ergo.sh launch --dry-run --source gs://YOUR_BUCKET/models/Ergo-mxfp4/
 # 4. serve (plain decode, production defaults; the kv_copy census skip is required today, see Limitations)
 scripts/ergo.sh launch --mode serve --source gs://YOUR_BUCKET/models/Ergo-mxfp4/ \
   --runtime-json '{"compile_census_skip":["kv_copy"]}' --run-id serve-1
-#    with DSpark speculative decoding (2-lane preset), add:
-#    --preset serve-spec-2lane --spec-json @configs/spec_2lane.json --draft-source gs://YOUR_BUCKET/models/Ergo-dspark/
+#    with DSpark speculative decoding, add ONE of (both need --draft-source gs://YOUR_BUCKET/models/Ergo-dspark/):
+#    --spec-json @configs/spec_kctx_sampling.json      sampled requests (Ergo's recommended temperature 1.0,
+#                                                       top_p 0.99) are sped up too; one chat at a time
+#    --preset serve-spec-2lane --spec-json @configs/spec_2lane.json
+#                                                       up to 2 chats, but only greedy (temperature 0) requests are
+#                                                       sped up; sampled requests run plain decode (~52 tok/s)
 
 # 5. check, query, stop
 scripts/ergo.sh status --run-id serve-1
@@ -181,7 +185,11 @@ Tests that need the tokenizer files are skipped when they are absent.
 - One chat runs at ~102 tok/s with DSpark at 2k context (measured); the estimated ceiling on this slice is about
   109-116 tok/s on device at 2k context (about 120-127 over HTTP on short prompts) [E]. At 32k context speed is about
   0.77x of 2k (78.4 vs 101.8 tok/s). Speculative decoding runs at most 2 lanes; speculative
-  sampling is certified at K5.
+  sampling is certified at K5 (G-S5) and serves one lane (`configs/spec_kctx_sampling.json`). Its first live serve
+  exposed a host-side bug, fixed here: an idle server failed closed 900 s after its last request (the dispatch
+  watchdog clock was left running; regression test `tests/spec/test_watchdog_idle.py`). After the fix a 30-minute pod
+  check passed: 40 sampled chats (10 cut off by the client), a 17-minute idle gap, 300 of 308 steps speculative, no
+  live compiles. That is not the pre-registered long soak above.
 - The 256-token tail prefill bucket is not certified and stays off; the rounds-per-call run (rpc) is INVALID.
 - Tested on one slice and one software stack (jax 0.11.2, libtpu 0.0.48.1).
 - References to unpublished files: code comments, docs, config `_doc` / `_note` fields and result files cite
