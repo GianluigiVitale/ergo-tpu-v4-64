@@ -1,0 +1,1100 @@
+{
+ "verdict": "PASS",
+ "gating_failed": [],
+ "skipped": [],
+ "url": "http://127.0.0.1:8000",
+ "auth": true,
+ "checks": {
+  "health_ready": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "ready": true,
+    "selftest": null,
+    "error": null
+   }
+  },
+  "selftest_present": {
+   "gating": false,
+   "status": "INFO",
+   "detail": {
+    "present": false
+   }
+  },
+  "models": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "model": "amazon-ergo",
+    "max_model_len": 32768
+   }
+  },
+  "ready_real_completion": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "finish": "length",
+    "tokens": 16,
+    "text": " Madrid. The capital of Germany is Berlin. The capital of England is London.",
+    "sanity": [],
+    "answer_ok": true,
+    "want": "madrid",
+    "error": null
+   }
+  },
+  "knowledge_facts": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "hits": 5,
+    "need": 4,
+    "rows": [
+     {
+      "want": [
+       "tokyo"
+      ],
+      "ok": true,
+      "status": 200,
+      "text": " Tokyo. The capital of China is Beijing"
+     },
+     {
+      "want": [
+       "au"
+      ],
+      "ok": true,
+      "status": 200,
+      "text": " Au. The chemical symbol for iron is"
+     },
+     {
+      "want": [
+       "jupiter"
+      ],
+      "ok": true,
+      "status": 200,
+      "text": " Jupiter.\nMercury is the smallest planet"
+     },
+     {
+      "want": [
+       "shakespeare"
+      ],
+      "ok": true,
+      "status": 200,
+      "text": " Shakespeare. The novel The Great Gatsby was"
+     },
+     {
+      "want": [
+       "four",
+       "4"
+      ],
+      "ok": true,
+      "status": 200,
+      "text": " four. One plus one equals two."
+     }
+    ]
+   }
+  },
+  "greedy_rerun_equal": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "rows": [
+     {
+      "equal": true,
+      "status": [
+       200,
+       200
+      ],
+      "first_div": 16,
+      "a": " The lighthouse\n",
+      "b": " The lighthouse\n"
+     },
+     {
+      "equal": true,
+      "status": [
+       200,
+       200
+      ],
+      "first_div": 25,
+      "a": " The old railway station\n",
+      "b": " The old railway station\n"
+     },
+     {
+      "equal": true,
+      "status": [
+       200,
+       200
+      ],
+      "first_div": 159,
+      "a": " A stone bridge.\nExplanation: The passage states that engineers built a stone br",
+      "b": " A stone bridge.\nExplanation: The passage states that engineers built a stone br"
+     }
+    ]
+   }
+  },
+  "stream_equals_buffered": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": [
+     200,
+     200
+    ],
+    "done": true,
+    "finish": [
+     "length",
+     "length"
+    ],
+    "first_div": 132,
+    "error": null
+   }
+  },
+  "max_tokens_length": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "finish": "length",
+    "tokens": 4
+   }
+  },
+  "stop_string": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "stop": "e l",
+    "status": 200,
+    "finish": "stop",
+    "got": " Th",
+    "want": " Th"
+   }
+  },
+  "seeded_sampling_repro": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": [
+     200,
+     200
+    ],
+    "first_div": 152,
+    "sanity": []
+   }
+  },
+  "seed_variation": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "distinct": 5,
+    "n": 5,
+    "status": [
+     200,
+     200,
+     200,
+     200,
+     200
+    ],
+    "sampled_differs_from_greedy": true
+   }
+  },
+  "chat_thinking": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "finish": "stop",
+    "answer_ok": true,
+    "want": "42",
+    "reasoning": "I'll respond simply with 42 in one short sentence. I'll make sure there's no extra text. \"17 + 25 = 42.\" That's one shor",
+    "content": "17 + 25 equals 42.",
+    "error": null
+   }
+  },
+  "chat_stream_equals_buffered": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "done": true,
+    "finish": "stop",
+    "reasoning_div": 233,
+    "content_div": 18,
+    "error": null
+   }
+  },
+  "chat_no_thinking": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "finish": "stop",
+    "answer_ok": true,
+    "want": "42",
+    "content": "17 + 25 = 42.",
+    "reasoning": "",
+    "error": null
+   }
+  },
+  "chat_tool_call": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "finish": "tool_calls",
+    "function": "get_weather",
+    "city_ok": true,
+    "arguments": "{\"city\": \"Paris\"}",
+    "content": "",
+    "error": null
+   }
+  },
+  "error_auth_missing_401": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 401,
+    "want": [
+     401
+    ],
+    "message": "invalid or missing API key",
+    "error": null
+   }
+  },
+  "error_auth_bad_401": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 401,
+    "want": [
+     401
+    ],
+    "message": "invalid or missing API key",
+    "error": null
+   }
+  },
+  "error_oversize_prompt_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "prompt is 32784 tokens, the context is 32768",
+    "error": null
+   }
+  },
+  "error_ctx_overflow_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "max_tokens 32768 + prompt 1 exceeds the context 32768",
+    "error": null
+   }
+  },
+  "error_temperature_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "body.temperature: Input should be less than or equal to 2",
+    "error": null
+   }
+  },
+  "error_top_p_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "body.top_p: Input should be greater than 0",
+    "error": null
+   }
+  },
+  "error_n2_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "body.n: Value error, only n=1 is supported",
+    "error": null
+   }
+  },
+  "error_logprobs_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "body: Value error, unsupported parameter(s): logprobs=True. This server does not implement them; omi",
+    "error": null
+   }
+  },
+  "error_max_tokens_zero_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "body.max_tokens: Input should be greater than or equal to 1",
+    "error": null
+   }
+  },
+  "error_unknown_model_404": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 404,
+    "want": [
+     404
+    ],
+    "message": "unknown model: no-such-model",
+    "error": null
+   }
+  },
+  "error_empty_messages_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "body.messages: Value error, messages must not be empty",
+    "error": null
+   }
+  },
+  "error_malformed_json_400": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 400,
+    "want": [
+     400
+    ],
+    "message": "body.17: JSON decode error",
+    "error": null
+   }
+  },
+  "seq_complete": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "n": 32,
+    "bad": []
+   }
+  },
+  "distinct_outputs": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "distinct": 32,
+    "need": 8,
+    "n": 32
+   }
+  },
+  "conc16_complete": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "n": 16,
+    "bad": []
+   }
+  },
+  "conc16_equality": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "exact": 15,
+    "n": 16,
+    "exact_frac": 0.938,
+    "min_exact_frac": 0.75,
+    "group_exact_frac": {
+     "65": 0.75,
+     "256": 1.0,
+     "1024": 1.0,
+     "2100": 1.0
+    },
+    "min_group_exact_frac": 0.5,
+    "bad_groups": [],
+    "early_divergences": [],
+    "max_early": 2,
+    "early_chars": 42,
+    "cross_request": [],
+    "needs_near_tie_check": [
+     8
+    ],
+    "divergences": [
+     {
+      "i": 8,
+      "prompt_len_target": 65,
+      "first_div_char": 78,
+      "early": false,
+      "len": [
+       151,
+       78
+      ],
+      "completion_tokens": [
+       32,
+       17
+      ],
+      "finish": [
+       "length",
+       "stop"
+      ],
+      "got": " It was converted into a museum about the history of transport in the region.\n\nPassage 9: The old railway station was converted into a museum about the",
+      "want": " It was converted into a museum about the history of transport in the region.\n"
+     }
+    ]
+   }
+  },
+  "shuf8_complete": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "n": 8,
+    "bad": []
+   }
+  },
+  "shuf8_equality": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "exact": 8,
+    "n": 8,
+    "exact_frac": 1.0,
+    "min_exact_frac": 0.75,
+    "group_exact_frac": {
+     "65": 1.0,
+     "256": 1.0,
+     "1024": 1.0,
+     "2100": 1.0
+    },
+    "min_group_exact_frac": 0.5,
+    "bad_groups": [],
+    "early_divergences": [],
+    "max_early": 1,
+    "early_chars": 42,
+    "cross_request": [],
+    "needs_near_tie_check": [],
+    "divergences": []
+   }
+  },
+  "stag8_complete": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "n": 8,
+    "bad": []
+   }
+  },
+  "stag8_equality": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "exact": 8,
+    "n": 8,
+    "exact_frac": 1.0,
+    "min_exact_frac": 0.75,
+    "group_exact_frac": {
+     "65": 1.0,
+     "256": 1.0,
+     "1024": 1.0,
+     "2100": 1.0
+    },
+    "min_group_exact_frac": 0.5,
+    "bad_groups": [],
+    "early_divergences": [],
+    "max_early": 1,
+    "early_chars": 42,
+    "cross_request": [],
+    "needs_near_tie_check": [],
+    "divergences": []
+   }
+  },
+  "conc32_complete": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "n": 32,
+    "bad": []
+   }
+  },
+  "conc32_equality": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "exact": 29,
+    "n": 32,
+    "exact_frac": 0.906,
+    "min_exact_frac": 0.75,
+    "group_exact_frac": {
+     "65": 0.75,
+     "256": 0.875,
+     "1024": 1.0,
+     "2100": 1.0
+    },
+    "min_group_exact_frac": 0.5,
+    "bad_groups": [],
+    "early_divergences": [
+     28,
+     29
+    ],
+    "max_early": 4,
+    "early_chars": 42,
+    "cross_request": [],
+    "needs_near_tie_check": [
+     8,
+     28,
+     29
+    ],
+    "divergences": [
+     {
+      "i": 8,
+      "prompt_len_target": 65,
+      "first_div_char": 78,
+      "early": false,
+      "len": [
+       151,
+       78
+      ],
+      "completion_tokens": [
+       32,
+       17
+      ],
+      "finish": [
+       "length",
+       "stop"
+      ],
+      "got": " It was converted into a museum about the history of transport in the region.\n\nPassage 9: The old railway station was converted into a museum about the",
+      "want": " It was converted into a museum about the history of transport in the region.\n"
+     },
+     {
+      "i": 28,
+      "prompt_len_target": 65,
+      "first_div_char": 21,
+      "early": true,
+      "len": [
+       116,
+       142
+      ],
+      "completion_tokens": [
+       32,
+       32
+      ],
+      "finish": [
+       "length",
+       "length"
+      ],
+      "got": " The castle's tower.\nExplanation: The passage states that the castle's tower offered a view of the sea.\n\nPassage 29:",
+      "want": " The castle's tower.\nQuestion: What was the old railway station converted into?\nAnswer: A museum about the history of transport in the region."
+     },
+     {
+      "i": 29,
+      "prompt_len_target": 256,
+      "first_div_char": 14,
+      "early": true,
+      "len": [
+       123,
+       14
+      ],
+      "completion_tokens": [
+       32,
+       5
+      ],
+      "finish": [
+       "length",
+       "stop"
+      ],
+      "got": " The old mill\nQuestion: What did the old mill become?\nAnswer: A museum\nQuestion: What did the old mill become a museum of?\n",
+      "want": " The old mill\n"
+     }
+    ]
+   }
+  },
+  "conc32_queueing": {
+   "gating": false,
+   "status": "INFO",
+   "detail": {
+    "n": 32,
+    "lanes_total": 16,
+    "max_lanes_busy": 16,
+    "max_queued": 31,
+    "exceeds_lanes": true
+   }
+  },
+  "lengths_complete": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "rows": [
+     {
+      "target_tokens": 100,
+      "prompt_tokens": 106,
+      "ok": true,
+      "status": 200
+     },
+     {
+      "target_tokens": 2000,
+      "prompt_tokens": 2005,
+      "ok": true,
+      "status": 200
+     },
+     {
+      "target_tokens": 8000,
+      "prompt_tokens": 7991,
+      "ok": true,
+      "status": 200
+     }
+    ]
+   }
+  },
+  "stall_complete": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "n": 9,
+    "bad": []
+   }
+  },
+  "stall_equality": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "exact": 9,
+    "n": 9,
+    "exact_frac": 1.0,
+    "min_exact_frac": 0.75,
+    "group_exact_frac": {
+     "stall": 1.0
+    },
+    "min_group_exact_frac": 0.5,
+    "bad_groups": [],
+    "early_divergences": [],
+    "max_early": 1,
+    "early_chars": 42,
+    "cross_request": [],
+    "needs_near_tie_check": [],
+    "divergences": []
+   }
+  },
+  "stall_covered": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "covered": true,
+    "uncovered_after_s": null,
+    "long_ttft_s": 17.796988758724183,
+    "long_status": 200,
+    "short_max_tokens": 1024
+   }
+  },
+  "cancel_prefill_frees_lane": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "mid_prefill": false,
+    "prefill_cancelled_total": null,
+    "prefilling_seen": null,
+    "bg_status": 200,
+    "bg_tokens": 256,
+    "settle_s": 0.002,
+    "health": {
+     "ready": true,
+     "lanes_busy": 0,
+     "lanes_live": 0,
+     "lanes_total": 16,
+     "queued": 0,
+     "prefilling": 0,
+     "prefill_interleave": false,
+     "prefill_jobs": [],
+     "failed": null,
+     "calls": {
+      "prefill": 275,
+      "decode": 345,
+      "spec_decode": 0
+     },
+     "decode_buckets": {
+      "1": {
+       "calls": 266,
+       "live_lanes": 266,
+       "padded_lanes": 0
+      },
+      "16": {
+       "calls": 79,
+       "live_lanes": 662,
+       "padded_lanes": 602
+      }
+     }
+    },
+    "next_status": 200
+   }
+  },
+  "cancel_frees_lane": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "disconnected": true,
+    "events": 20,
+    "max_tokens": 2000,
+    "settle_s": 0.664,
+    "health": {
+     "ready": true,
+     "lanes_busy": 0,
+     "lanes_live": 0,
+     "lanes_total": 16,
+     "queued": 0,
+     "prefilling": 0,
+     "prefill_interleave": false,
+     "prefill_jobs": [],
+     "failed": null,
+     "calls": {
+      "prefill": 277,
+      "decode": 370,
+      "spec_decode": 0
+     },
+     "decode_buckets": {
+      "1": {
+       "calls": 291,
+       "live_lanes": 291,
+       "padded_lanes": 0
+      },
+      "16": {
+       "calls": 79,
+       "live_lanes": 662,
+       "padded_lanes": 602
+      }
+     }
+    },
+    "next_status": 200
+   }
+  },
+  "health_after": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "ready": true,
+    "lanes_busy": 0,
+    "queued": 0
+   }
+  },
+  "live_compiles_zero": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "status": 200,
+    "live_compiles": 0.0,
+    "live_metric_present": false,
+    "compile_watch_present": true,
+    "metrics_chars": 1124
+   }
+  },
+  "garbage_detector": {
+   "gating": true,
+   "status": "PASS",
+   "detail": {
+    "n_texts": 132,
+    "bad": []
+   }
+  }
+ },
+ "metrics": {
+  "health_initial": {
+   "ready": true,
+   "lanes_busy": 0,
+   "lanes_live": 0,
+   "lanes_total": 16,
+   "queued": 0,
+   "prefilling": 0,
+   "prefill_interleave": false,
+   "prefill_jobs": [],
+   "failed": null,
+   "calls": {
+    "prefill": 0,
+    "decode": 0,
+    "spec_decode": 0
+   },
+   "decode_buckets": {}
+  },
+  "server": {
+   "model": "amazon-ergo",
+   "max_model_len": 32768,
+   "lanes_total": 16
+  },
+  "chars_per_token": 5.305,
+  "conc1_sequential": {
+   "n": 32,
+   "ok": 32,
+   "wall_s": 35.7,
+   "completion_tokens": 453,
+   "agg_tok_s": 12.689,
+   "wall_includes_stagger_s": 0.0,
+   "ttft_s_median": 0.5575,
+   "ttft_s_max": 1.6078,
+   "e2e_s_median": 0.9124,
+   "e2e_s_max": 2.2017,
+   "decode_tok_s_median": 49.795,
+   "max_inter_token_gap_s": 0.314,
+   "inter_token_gap_s_median": 0.1987,
+   "label": "M client side; decode_tok_s approx (1 token assumed in the first event); inter-token gap = largest interval between consecutive non-empty SSE deltas after the first; agg_tok_s wall includes the submit stagger"
+  },
+  "eq_prompt_tokens": [
+   71,
+   268,
+   1035,
+   2097,
+   66,
+   257,
+   1024,
+   2104,
+   71,
+   261,
+   1032,
+   2101,
+   69,
+   260,
+   1024,
+   2106,
+   72,
+   258,
+   1027,
+   2099,
+   71,
+   268,
+   1036,
+   2099,
+   67,
+   259,
+   1024,
+   2104,
+   73,
+   261,
+   1031,
+   2100
+  ],
+  "conc16": {
+   "n": 16,
+   "ok": 16,
+   "wall_s": 14.519,
+   "completion_tokens": 185,
+   "agg_tok_s": 12.742,
+   "wall_includes_stagger_s": 0.0,
+   "ttft_s_median": 7.6453,
+   "ttft_s_max": 13.4353,
+   "e2e_s_median": 14.1059,
+   "e2e_s_max": 14.5113,
+   "decode_tok_s_median": 1.1895,
+   "max_inter_token_gap_s": 13.4638,
+   "inter_token_gap_s_median": 6.4617,
+   "label": "M client side; decode_tok_s approx (1 token assumed in the first event); inter-token gap = largest interval between consecutive non-empty SSE deltas after the first; agg_tok_s wall includes the submit stagger",
+   "max_lanes_busy": 16,
+   "max_queued": 15
+  },
+  "shuf8": {
+   "n": 8,
+   "ok": 8,
+   "wall_s": 7.338,
+   "completion_tokens": 81,
+   "agg_tok_s": 11.038,
+   "wall_includes_stagger_s": 0.14,
+   "ttft_s_median": 3.8113,
+   "ttft_s_max": 6.5397,
+   "e2e_s_median": 7.1541,
+   "e2e_s_max": 7.2143,
+   "decode_tok_s_median": 1.955,
+   "max_inter_token_gap_s": 6.6265,
+   "inter_token_gap_s_median": 3.323,
+   "label": "M client side; decode_tok_s approx (1 token assumed in the first event); inter-token gap = largest interval between consecutive non-empty SSE deltas after the first; agg_tok_s wall includes the submit stagger",
+   "max_lanes_busy": 8,
+   "max_queued": 7
+  },
+  "stag8": {
+   "n": 8,
+   "ok": 8,
+   "wall_s": 7.475,
+   "completion_tokens": 81,
+   "agg_tok_s": 10.836,
+   "wall_includes_stagger_s": 3.5,
+   "ttft_s_median": 2.1515,
+   "ttft_s_max": 3.3174,
+   "e2e_s_median": 5.0884,
+   "e2e_s_max": 6.971,
+   "decode_tok_s_median": 3.4984,
+   "max_inter_token_gap_s": 6.2576,
+   "inter_token_gap_s_median": 2.9367,
+   "label": "M client side; decode_tok_s approx (1 token assumed in the first event); inter-token gap = largest interval between consecutive non-empty SSE deltas after the first; agg_tok_s wall includes the submit stagger",
+   "max_lanes_busy": 7,
+   "max_queued": 4
+  },
+  "conc32": {
+   "n": 32,
+   "ok": 32,
+   "wall_s": 29.431,
+   "completion_tokens": 495,
+   "agg_tok_s": 16.819,
+   "wall_includes_stagger_s": 0.0,
+   "ttft_s_median": 15.059,
+   "ttft_s_max": 28.854,
+   "e2e_s_median": 26.2415,
+   "e2e_s_max": 29.4205,
+   "decode_tok_s_median": 1.811,
+   "max_inter_token_gap_s": 14.4038,
+   "inter_token_gap_s_median": 7.9612,
+   "label": "M client side; decode_tok_s approx (1 token assumed in the first event); inter-token gap = largest interval between consecutive non-empty SSE deltas after the first; agg_tok_s wall includes the submit stagger",
+   "max_lanes_busy": 16,
+   "max_queued": 31
+  },
+  "lengths": [
+   {
+    "target_tokens": 100,
+    "prompt_tokens": 106,
+    "ok": true,
+    "status": 200,
+    "ttft_s": 0.470506455283612,
+    "e2e_s": 2.8585,
+    "completion_tokens": 128,
+    "decode_tok_s": 53.182126697627574,
+    "error": null
+   },
+   {
+    "target_tokens": 2000,
+    "prompt_tokens": 2005,
+    "ok": true,
+    "status": 200,
+    "ttft_s": 1.1423610909841955,
+    "e2e_s": 3.5359,
+    "completion_tokens": 128,
+    "decode_tok_s": 53.05864798718992,
+    "error": null
+   },
+   {
+    "target_tokens": 8000,
+    "prompt_tokens": 7991,
+    "ok": true,
+    "status": 200,
+    "ttft_s": 4.595123179722577,
+    "e2e_s": 7.0,
+    "completion_tokens": 128,
+    "decode_tok_s": 52.80947432091965,
+    "error": null
+   }
+  ],
+  "stall": {
+   "n_short": 8,
+   "long_pos": 4,
+   "short_max_tokens": 1024,
+   "interval_s": 0.5,
+   "long_prompt_tokens": 29970,
+   "long_chunks": 30,
+   "prefill_cp": 1024,
+   "long_solo_ttft_s": 17.480308225378394,
+   "chunk_s_est": 0.5827,
+   "long_ttft_s": 17.796988758724183,
+   "max_inter_token_gap_s": 20.8695,
+   "inter_token_gap_s_median": 10.7951,
+   "short_max_gap_s": [
+    20.869466558098793,
+    20.618956182152033,
+    20.168975925073028,
+    19.719517367891967,
+    1.8707498810254037,
+    1.4166925852186978,
+    0.9582037390209734,
+    0.49940996430814266
+   ],
+   "short_ttft_after_long_s_max": 17.7563,
+   "short_ttft_after_long_s_median": 17.6896,
+   "covered": true,
+   "uncovered_after_s": null,
+   "max_lanes_busy": 9,
+   "max_queued": 4,
+   "wall_s": 51.794
+  },
+  "health_final": {
+   "ready": true,
+   "lanes_busy": 0,
+   "lanes_live": 0,
+   "lanes_total": 16,
+   "queued": 0,
+   "prefilling": 0,
+   "prefill_interleave": false,
+   "prefill_jobs": [],
+   "failed": null,
+   "calls": {
+    "prefill": 278,
+    "decode": 372,
+    "spec_decode": 0
+   },
+   "decode_buckets": {
+    "1": {
+     "calls": 293,
+     "live_lanes": 293,
+     "padded_lanes": 0
+    },
+    "16": {
+     "calls": 79,
+     "live_lanes": 662,
+     "padded_lanes": 602
+    }
+   }
+  }
+ },
+ "config": {
+  "url": "http://127.0.0.1:8000",
+  "out": "lc3-o-r3-20261205-014617.json",
+  "api_key_file": null,
+  "model": null,
+  "timeout": 900.0,
+  "request_deadline_s": 180.0,
+  "request_deadline_per_token_s": 0.5,
+  "deadline_s": 5400.0,
+  "lens": "100,2000,8000",
+  "conc_lens": "65,256,1024,2100",
+  "metrics_max_tokens": 128,
+  "eq_max_tokens": 32,
+  "chat_max_tokens": 1024,
+  "conc": 16,
+  "shuf": 8,
+  "stag": 8,
+  "stag_interval": 0.5,
+  "over": 32,
+  "min_exact_frac": 0.75,
+  "min_group_exact_frac": 0.5,
+  "early_div_tokens": 8.0,
+  "cross_margin_tokens": 6.0,
+  "cancel_max_tokens": 2000,
+  "cancel_after": 20,
+  "cancel_settle_s": 2.0,
+  "prefill_cp": 1024,
+  "stall_long_len": 30000,
+  "stall_n": 8,
+  "stall_max_tokens": 1024,
+  "stall_interval": 0.5,
+  "stall_long_pos": 4,
+  "cancel_prefill_len": 8000,
+  "cancel_prefill_wait_s": 3.0,
+  "skip": ""
+ },
+ "labels": "timings [M] client side (include HTTP); equality is text-level on decoded outputs",
+ "utc": "2026-12-05T01:54:18Z"
+}

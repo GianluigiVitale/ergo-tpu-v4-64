@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=78", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ergo-tpu"
+version = "0.1.0.dev0"
+description = "Amazon Ergo (MXFP4 MoE) inference engine for a TPU v4-64 slice, native JAX + Pallas"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "jax==0.11.2",
+  "jaxlib==0.11.2",
+  "numpy>=2.0",
+  "ml_dtypes>=0.5",
+  "safetensors>=0.7",
+  "tokenizers>=0.22",
+  "jinja2>=3.1",
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "pydantic>=2.8",
+]
+
+[project.optional-dependencies]
+pod = ["jax[tpu]==0.11.2", "google-cloud-storage>=3.0"]
+test = ["pytest>=8", "torch>=2.10", "httpx2"]
+
+[project.scripts]
+ergo = "ergo_tpu.cli:main"
+ergo-tpu = "ergo_tpu.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ergo_tpu*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long CPU tests (TPU lowering smoke, integration)"]

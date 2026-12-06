@@ -1,0 +1,73 @@
+{
+ "R1_split": {
+  "evaluated": true,
+  "a_over_t_max": 0.14363639854992694,
+  "a2_over_t_max": 0.1472013140012614,
+  "t_cp_min_s": 0.19850916598391308,
+  "overhead_call_ms": 10.599924916667419,
+  "call_points_ms": {
+   "256": 198.50916598391308,
+   "512": 312.01260753108977,
+   "1024": 550.8008412018951
+  },
+  "fit": {
+   "a_ms": 79.11504914851042,
+   "b_ms": 0.45980885450411085
+  },
+  "device_points_ms": {
+   "256": 187.90924106724566,
+   "512": 301.41268261442235,
+   "1024": 540.2009162852277
+  },
+  "bench_pick": "cp256_bucket",
+  "pick": "cp256_bucket",
+  "agree_with_bench": true
+ },
+ "R2_collectives": {
+  "evaluated": true,
+  "p4_ms": 79.64299283300001,
+  "p6_ms": 129.34976749914063,
+  "module_ms": 1164.4332553336797,
+  "share": 0.17948024017250497,
+  "share_op": 0.17948024017250497,
+  "share_wire": 0.15715451555620571,
+  "p5_ms": 0.35965972521093753,
+  "fire": true,
+  "pick": null,
+  "p6_labelled_by": {
+   "shape_rule": 8064
+  },
+  "post_hoc": true,
+  "provisional_pick": "collective_trim",
+  "why_post_hoc": "the bench's launch commit did not carry the P6 shape rule: the rule was written after this trace was seen, so R2 is informative only (DR#1); confirm on a fresh launch",
+  "compile_tree_check": "compile tree /dev/shm/ergo/src/52a72145d895: no tag map (trace_root_line_tags; rerun xprof_collectives with --root-model-dir /dev/shm/ergo/src/52a72145d895=<its ergo_tpu/model>)"
+ },
+ "R3_mxfp4": {
+  "evaluated": true,
+  "share": 0.11622133358312305,
+  "per_entry": {
+   "rank0/prod1024": 0.11298283687059651,
+   "rank1/prod1024": 0.11279291711544756,
+   "rank2/prod1024": 0.1330454100966463,
+   "rank3/prod1024": 0.11315557484255366,
+   "rank4/prod1024": 0.11043797026955937,
+   "rank5/prod1024": 0.11135083163295241,
+   "rank6/prod1024": 0.1259639421572353,
+   "rank7/prod1024": 0.11004118567999328
+  },
+  "fire": false,
+  "pick": null
+ },
+ "bars": {
+  "a_frac": 0.5,
+  "t_cp_min_s": 0.25,
+  "coll_share": 0.15,
+  "mxfp4_share": 0.25
+ },
+ "picks": [
+  "cp256_bucket"
+ ],
+ "provisional": [
+  "collective_trim"
+ ]
+}

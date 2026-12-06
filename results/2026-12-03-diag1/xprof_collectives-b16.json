@@ -1,0 +1,152 @@
+{
+ "n_hosts": 8,
+ "n_cores": 64,
+ "executions_per_core": 2,
+ "executions_seen": [
+  2
+ ],
+ "steps": 32,
+ "module_ms_per_step": 57.43978874657276,
+ "incomplete_instances": 0,
+ "classes": {
+  "C1": {
+   "per_step": 64.0,
+   "shapes": {
+    "f32[16,8192]": 131072
+   },
+   "op_ms_per_step": 3.7689583695590825,
+   "op_ms_per_step_max_core": 3.8216821206562503,
+   "wire_ms_per_step": 3.7117154739375002,
+   "wait_ms_per_step": 0.05724289562158204,
+   "wait_ms_per_step_max_core": 0.10996664671875,
+   "wait_ms_per_step_min_core": 0.02765410071875,
+   "wire_us_per_op": 57.99555428027343,
+   "op_us_per_op_mean": 58.88997452436065,
+   "wait_share_p50": 0.014491885654482816,
+   "straggler_host_counts": {
+    "rank1": 737,
+    "rank0": 468,
+    "rank7": 253,
+    "rank2": 250,
+    "rank3": 198,
+    "rank4": 87,
+    "rank6": 46,
+    "rank5": 9
+   }
+  },
+  "C2": {
+   "per_step": 63.0,
+   "shapes": {
+    "f32[16,9,8192]": 129024
+   },
+   "op_ms_per_step": 15.090573289090333,
+   "op_ms_per_step_max_core": 15.560062764468752,
+   "wire_ms_per_step": 8.108721702375,
+   "wait_ms_per_step": 6.981851586715332,
+   "wait_ms_per_step_max_core": 7.451341062093751,
+   "wait_ms_per_step_min_core": 6.632107276187501,
+   "wire_us_per_op": 128.70986829166665,
+   "op_us_per_op_mean": 239.53290935064015,
+   "wait_share_p50": 0.45366749095439785,
+   "straggler_host_counts": {
+    "rank4": 315,
+    "rank5": 290,
+    "rank2": 257,
+    "rank6": 257,
+    "rank3": 242,
+    "rank0": 224,
+    "rank1": 222,
+    "rank7": 209
+   }
+  },
+  "dense_ffn": {
+   "per_step": 1.0,
+   "shapes": {
+    "f32[16,8192]": 2048
+   },
+   "op_ms_per_step": 0.05596755593457032,
+   "op_ms_per_step_max_core": 0.056013560375,
+   "wire_ms_per_step": 0.055657817906250004,
+   "wait_ms_per_step": 0.0003097380283203125,
+   "wait_ms_per_step_max_core": 0.00035574246875,
+   "wait_ms_per_step_min_core": 0.00023431937500000002,
+   "wire_us_per_op": 55.657817906249996,
+   "op_us_per_op_mean": 55.967555934570306,
+   "wait_share_p50": 0.005169587826561002,
+   "straggler_host_counts": {
+    "rank2": 8,
+    "rank1": 6,
+    "rank5": 4,
+    "rank4": 4,
+    "rank7": 3,
+    "rank3": 3,
+    "rank0": 3,
+    "rank6": 1
+   }
+  },
+  "embed": {
+   "per_step": 1.0,
+   "shapes": {
+    "f32[16,8192]": 2048
+   },
+   "op_ms_per_step": 0.08765823460058594,
+   "op_ms_per_step_max_core": 0.096634280125,
+   "wire_ms_per_step": 0.055773992812500006,
+   "wait_ms_per_step": 0.03188424178808594,
+   "wait_ms_per_step_max_core": 0.0408602873125,
+   "wait_ms_per_step_min_core": 0.02134330621875,
+   "wire_us_per_op": 55.7739928125,
+   "op_us_per_op_mean": 87.65823460058593,
+   "wait_share_p50": 0.19286451081779177,
+   "straggler_host_counts": {
+    "rank3": 30,
+    "rank5": 1,
+    "rank0": 1
+   }
+  },
+  "other:pmax": {
+   "per_step": 0.0625,
+   "shapes": {
+    "s32[516]": 128
+   },
+   "op_ms_per_step": 0.003708919503417969,
+   "op_ms_per_step_max_core": 0.0043650418437500005,
+   "wire_ms_per_step": 0.00283316965625,
+   "wait_ms_per_step": 0.0008757498471679688,
+   "wait_ms_per_step_max_core": 0.0015318721875,
+   "wait_ms_per_step_min_core": 0.0,
+   "wire_us_per_op": 45.3307145,
+   "op_us_per_op_mean": 59.342712054687496,
+   "wait_share_p50": 0.23848748439453948,
+   "straggler_host_counts": {
+    "rank3": 2
+   }
+  },
+  "sampler": {
+   "per_step": 1.0,
+   "shapes": {
+    "f32[512,129]": 2048
+   },
+   "op_ms_per_step": 0.05880879368310547,
+   "op_ms_per_step_max_core": 0.0732061858125,
+   "wire_ms_per_step": 0.049404176875000004,
+   "wait_ms_per_step": 0.009404616808105469,
+   "wait_ms_per_step_max_core": 0.0238020089375,
+   "wait_ms_per_step_min_core": 5.673546875e-05,
+   "wire_us_per_op": 49.404176875,
+   "op_us_per_op_mean": 58.80879368310546,
+   "wait_share_p50": 0.1606172557979685,
+   "straggler_host_counts": {
+    "rank0": 29,
+    "rank5": 2,
+    "rank6": 1
+   }
+  }
+ },
+ "total": {
+  "op_ms_per_step": 19.065675162371097,
+  "wire_ms_per_step": 11.9841063335625,
+  "wait_ms_per_step": 7.081568828808594
+ },
+ "arm": "b16"
+}

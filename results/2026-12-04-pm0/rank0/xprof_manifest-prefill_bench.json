@@ -1,0 +1,38 @@
+{
+ "run_id": "pm0-20261204-222653",
+ "rank": 0,
+ "upload_root": "gs://YOUR_BUCKET/ergo-tpu/runs/",
+ "backend": "tpu",
+ "gate": "prefill_bench",
+ "traces": [
+  {
+   "arm": "prod1024",
+   "cp": 1024,
+   "calls": 2,
+   "n_steps": 1,
+   "steps": 2,
+   "lanes": 1024,
+   "tokens": 2048,
+   "slope_ms": 539.1710279842042,
+   "module_re": "_prefill_body",
+   "counts_ok": true,
+   "files": [
+    {
+     "rel_path": "xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-0.trace.json.gz",
+     "bytes": 32779626,
+     "object": "gs://YOUR_BUCKET/ergo-tpu/runs/pm0-20261204-222653/rank0/xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-0.trace.json.gz"
+    },
+    {
+     "rel_path": "xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-0.xplane.pb",
+     "bytes": 253254823,
+     "object": "gs://YOUR_BUCKET/ergo-tpu/runs/pm0-20261204-222653/rank0/xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-0.xplane.pb"
+    }
+   ],
+   "bytes": 286034449,
+   "over_cap": false
+  }
+ ],
+ "skipped": [],
+ "warnings": [],
+ "how": "python scripts/perf/xprof_breakdown.py <this manifest> [--print-cp] --out OUT"
+}

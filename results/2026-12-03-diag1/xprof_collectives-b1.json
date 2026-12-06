@@ -1,0 +1,154 @@
+{
+ "n_hosts": 8,
+ "n_cores": 64,
+ "executions_per_core": 2,
+ "executions_seen": [
+  2
+ ],
+ "steps": 32,
+ "module_ms_per_step": 23.1029266829126,
+ "incomplete_instances": 0,
+ "classes": {
+  "C1": {
+   "per_step": 64.0,
+   "shapes": {
+    "f32[1,8192]": 131072
+   },
+   "op_ms_per_step": 2.939824997722168,
+   "op_ms_per_step_max_core": 2.9552104631875,
+   "wire_ms_per_step": 2.8686637159375,
+   "wait_ms_per_step": 0.07116128178466798,
+   "wait_ms_per_step_max_core": 0.08654674725,
+   "wait_ms_per_step_min_core": 0.026104835625000003,
+   "wire_us_per_op": 44.82287056152344,
+   "op_us_per_op_mean": 45.93476558940887,
+   "wait_share_p50": 0.02378011966625355,
+   "straggler_host_counts": {
+    "rank4": 1693,
+    "rank2": 204,
+    "rank1": 37,
+    "rank0": 31,
+    "rank6": 28,
+    "rank5": 23,
+    "rank7": 21,
+    "rank3": 11
+   }
+  },
+  "C2": {
+   "per_step": 63.0,
+   "shapes": {
+    "f32[1,9,8192]": 129024
+   },
+   "op_ms_per_step": 5.915599267098145,
+   "op_ms_per_step_max_core": 6.00985601065625,
+   "wire_ms_per_step": 3.4404627778125003,
+   "wait_ms_per_step": 2.475136489285645,
+   "wait_ms_per_step_max_core": 2.5693932328437503,
+   "wait_ms_per_step_min_core": 2.3802105842500003,
+   "wire_us_per_op": 54.610520282738094,
+   "op_us_per_op_mean": 93.89840106504991,
+   "wait_share_p50": 0.3316553634280554,
+   "straggler_host_counts": {
+    "rank5": 338,
+    "rank0": 318,
+    "rank1": 289,
+    "rank7": 272,
+    "rank3": 261,
+    "rank6": 207,
+    "rank2": 185,
+    "rank4": 146
+   }
+  },
+  "dense_ffn": {
+   "per_step": 1.0,
+   "shapes": {
+    "f32[1,8192]": 2048
+   },
+   "op_ms_per_step": 0.04591957619335938,
+   "op_ms_per_step_max_core": 0.046008066468750004,
+   "wire_ms_per_step": 0.0454116099375,
+   "wait_ms_per_step": 0.000507966255859375,
+   "wait_ms_per_step_max_core": 0.00059645653125,
+   "wait_ms_per_step_min_core": 0.00040739668750000005,
+   "wire_us_per_op": 45.411609937499996,
+   "op_us_per_op_mean": 45.919576193359376,
+   "wait_share_p50": 0.01040059625381953,
+   "straggler_host_counts": {
+    "rank2": 7,
+    "rank4": 7,
+    "rank0": 4,
+    "rank5": 4,
+    "rank6": 4,
+    "rank1": 3,
+    "rank3": 2,
+    "rank7": 1
+   }
+  },
+  "embed": {
+   "per_step": 1.0,
+   "shapes": {
+    "f32[1,8192]": 2048
+   },
+   "op_ms_per_step": 0.07543530268798829,
+   "op_ms_per_step_max_core": 0.08464547709375,
+   "wire_ms_per_step": 0.045967834750000006,
+   "wait_ms_per_step": 0.02946746793798828,
+   "wait_ms_per_step_max_core": 0.038677642343750006,
+   "wait_ms_per_step_min_core": 0.010215929156250001,
+   "wire_us_per_op": 45.967834749999994,
+   "op_us_per_op_mean": 75.43530268798828,
+   "wait_share_p50": 0.21927653094552202,
+   "straggler_host_counts": {
+    "rank3": 30,
+    "rank4": 1,
+    "rank2": 1
+   }
+  },
+  "other:pmax": {
+   "per_step": 0.0625,
+   "shapes": {
+    "s32[36]": 128
+   },
+   "op_ms_per_step": 0.003468234775390625,
+   "op_ms_per_step_max_core": 0.003906743875,
+   "wire_ms_per_step": 0.002822943625,
+   "wait_ms_per_step": 0.0006452911503906251,
+   "wait_ms_per_step_max_core": 0.00108380025,
+   "wait_ms_per_step_min_core": 1.1026781250000001e-05,
+   "wire_us_per_op": 45.167097999999996,
+   "op_us_per_op_mean": 55.49175640625,
+   "wait_share_p50": 0.22040421826855858,
+   "straggler_host_counts": {
+    "rank3": 2
+   }
+  },
+  "sampler": {
+   "per_step": 1.0,
+   "shapes": {
+    "f32[32,1,129]": 2048
+   },
+   "op_ms_per_step": 0.05768263122851563,
+   "op_ms_per_step_max_core": 0.07096698378125,
+   "wire_ms_per_step": 0.041004862937500004,
+   "wait_ms_per_step": 0.016677768291015627,
+   "wait_ms_per_step_max_core": 0.029962120843750002,
+   "wait_ms_per_step_min_core": 0.008039272093750001,
+   "wire_us_per_op": 41.0048629375,
+   "op_us_per_op_mean": 57.682631228515625,
+   "wait_share_p50": 0.27113171890132304,
+   "straggler_host_counts": {
+    "rank5": 11,
+    "rank6": 7,
+    "rank0": 6,
+    "rank7": 5,
+    "rank2": 3
+   }
+  }
+ },
+ "total": {
+  "op_ms_per_step": 9.037930009705567,
+  "wire_ms_per_step": 6.444333745000001,
+  "wait_ms_per_step": 2.5935962647055666
+ },
+ "arm": "b1"
+}

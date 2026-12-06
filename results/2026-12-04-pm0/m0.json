@@ -1,0 +1,55 @@
+{
+ "R1_split": {
+  "evaluated": true,
+  "a_over_t_max": 0.14363639854992694,
+  "a2_over_t_max": 0.1472013140012614,
+  "t_cp_min_s": 0.19850916598391308,
+  "overhead_call_ms": 10.599924916667419,
+  "call_points_ms": {
+   "256": 198.50916598391308,
+   "512": 312.01260753108977,
+   "1024": 550.8008412018951
+  },
+  "fit": {
+   "a_ms": 79.11504914851042,
+   "b_ms": 0.45980885450411085
+  },
+  "device_points_ms": {
+   "256": 187.90924106724566,
+   "512": 301.41268261442235,
+   "1024": 540.2009162852277
+  },
+  "bench_pick": "cp256_bucket",
+  "pick": "cp256_bucket",
+  "agree_with_bench": true
+ },
+ "R2_collectives": {
+  "evaluated": false,
+  "why": "classes ['P6'] missing (no source_stack in the trace?) or module ms 1164.4332553336797"
+ },
+ "R3_mxfp4": {
+  "evaluated": true,
+  "share": 0.11622133358312305,
+  "per_entry": {
+   "rank0/prod1024": 0.11298283687059651,
+   "rank1/prod1024": 0.11279291711544756,
+   "rank2/prod1024": 0.1330454100966463,
+   "rank3/prod1024": 0.11315557484255366,
+   "rank4/prod1024": 0.11043797026955937,
+   "rank5/prod1024": 0.11135083163295241,
+   "rank6/prod1024": 0.1259639421572353,
+   "rank7/prod1024": 0.11004118567999328
+  },
+  "fire": false,
+  "pick": null
+ },
+ "bars": {
+  "a_frac": 0.5,
+  "t_cp_min_s": 0.25,
+  "coll_share": 0.15,
+  "mxfp4_share": 0.25
+ },
+ "picks": [
+  "cp256_bucket"
+ ]
+}

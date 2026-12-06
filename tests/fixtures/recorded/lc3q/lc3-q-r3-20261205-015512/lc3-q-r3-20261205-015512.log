@@ -1,0 +1,49 @@
+[serve_smoke] health_ready                     PASS {"status": 200, "ready": true, "selftest": null, "error": null}
+[serve_smoke] selftest_present                 INFO (informative) {"present": false}
+[serve_smoke] models                           PASS {"status": 200, "model": "amazon-ergo", "max_model_len": 32768}
+[serve_smoke] ready_real_completion            PASS {"status": 200, "finish": "length", "tokens": 16, "text": " Madrid. The capital of Germany is Berlin. The capital of England is London.", "sanity": [], "answer_ok": true, "want": "madrid", "error": nu
+[serve_smoke] knowledge_facts                  PASS {"hits": 5, "need": 4, "rows": [{"want": ["tokyo"], "ok": true, "status": 200, "text": " Tokyo. The capital of China is Beijing"}, {"want": ["au"], "ok": true, "status": 200, "text": " Au. The chemica
+[serve_smoke] greedy_rerun_equal               PASS {"rows": [{"equal": true, "status": [200, 200], "first_div": 16, "a": " The lighthouse\n", "b": " The lighthouse\n"}, {"equal": true, "status": [200, 200], "first_div": 25, "a": " The old railway stat
+[serve_smoke] stream_equals_buffered           PASS {"status": [200, 200], "done": true, "finish": ["length", "length"], "first_div": 132, "error": null}
+[serve_smoke] max_tokens_length                PASS {"status": 200, "finish": "length", "tokens": 4}
+[serve_smoke] stop_string                      PASS {"stop": "e l", "status": 200, "finish": "stop", "got": " Th", "want": " Th"}
+[serve_smoke] seeded_sampling_repro            PASS {"status": [200, 200], "first_div": 152, "sanity": []}
+[serve_smoke] seed_variation                   PASS {"distinct": 5, "n": 5, "status": [200, 200, 200, 200, 200], "sampled_differs_from_greedy": true}
+[serve_smoke] chat_thinking                    PASS {"status": 200, "finish": "stop", "answer_ok": true, "want": "42", "reasoning": "I'll respond simply with 42 in one short sentence. I'll make sure there's no extra text. \"17 + 25 = 42.\" That's one s
+[serve_smoke] chat_stream_equals_buffered      PASS {"status": 200, "done": true, "finish": "stop", "reasoning_div": 233, "content_div": 18, "error": null}
+[serve_smoke] chat_no_thinking                 PASS {"status": 200, "finish": "stop", "answer_ok": true, "want": "42", "content": "17 + 25 = 42.", "reasoning": "", "error": null}
+[serve_smoke] chat_tool_call                   PASS {"status": 200, "finish": "tool_calls", "function": "get_weather", "city_ok": true, "arguments": "{\"city\": \"Paris\"}", "content": "", "error": null}
+[serve_smoke] error_auth_missing_401           PASS {"status": 401, "want": [401], "message": "invalid or missing API key", "error": null}
+[serve_smoke] error_auth_bad_401               PASS {"status": 401, "want": [401], "message": "invalid or missing API key", "error": null}
+[serve_smoke] error_oversize_prompt_400        PASS {"status": 400, "want": [400], "message": "prompt is 32784 tokens, the context is 32768", "error": null}
+[serve_smoke] error_ctx_overflow_400           PASS {"status": 400, "want": [400], "message": "max_tokens 32768 + prompt 1 exceeds the context 32768", "error": null}
+[serve_smoke] error_temperature_400            PASS {"status": 400, "want": [400], "message": "body.temperature: Input should be less than or equal to 2", "error": null}
+[serve_smoke] error_top_p_400                  PASS {"status": 400, "want": [400], "message": "body.top_p: Input should be greater than 0", "error": null}
+[serve_smoke] error_n2_400                     PASS {"status": 400, "want": [400], "message": "body.n: Value error, only n=1 is supported", "error": null}
+[serve_smoke] error_logprobs_400               PASS {"status": 400, "want": [400], "message": "body: Value error, unsupported parameter(s): logprobs=True. This server does not implement them; omi", "error": null}
+[serve_smoke] error_max_tokens_zero_400        PASS {"status": 400, "want": [400], "message": "body.max_tokens: Input should be greater than or equal to 1", "error": null}
+[serve_smoke] error_unknown_model_404          PASS {"status": 404, "want": [404], "message": "unknown model: no-such-model", "error": null}
+[serve_smoke] error_empty_messages_400         PASS {"status": 400, "want": [400], "message": "body.messages: Value error, messages must not be empty", "error": null}
+[serve_smoke] error_malformed_json_400         PASS {"status": 400, "want": [400], "message": "body.17: JSON decode error", "error": null}
+[serve_smoke] seq_complete                     PASS {"n": 32, "bad": []}
+[serve_smoke] distinct_outputs                 PASS {"distinct": 32, "need": 8, "n": 32}
+[serve_smoke] conc16_complete                  PASS {"n": 16, "bad": []}
+[serve_smoke] conc16_equality                  PASS {"exact": 15, "n": 16, "exact_frac": 0.938, "min_exact_frac": 0.75, "group_exact_frac": {"65": 0.75, "256": 1.0, "1024": 1.0, "2100": 1.0}, "min_group_exact_frac": 0.5, "bad_groups": [], "early_diverg
+[serve_smoke] shuf8_complete                   PASS {"n": 8, "bad": []}
+[serve_smoke] shuf8_equality                   PASS {"exact": 8, "n": 8, "exact_frac": 1.0, "min_exact_frac": 0.75, "group_exact_frac": {"65": 1.0, "256": 1.0, "1024": 1.0, "2100": 1.0}, "min_group_exact_frac": 0.5, "bad_groups": [], "early_divergences
+[serve_smoke] stag8_complete                   PASS {"n": 8, "bad": []}
+[serve_smoke] stag8_equality                   PASS {"exact": 8, "n": 8, "exact_frac": 1.0, "min_exact_frac": 0.75, "group_exact_frac": {"65": 1.0, "256": 1.0, "1024": 1.0, "2100": 1.0}, "min_group_exact_frac": 0.5, "bad_groups": [], "early_divergences
+[serve_smoke] conc32_complete                  PASS {"n": 32, "bad": []}
+[serve_smoke] conc32_equality                  PASS {"exact": 30, "n": 32, "exact_frac": 0.938, "min_exact_frac": 0.75, "group_exact_frac": {"65": 0.875, "256": 0.875, "1024": 1.0, "2100": 1.0}, "min_group_exact_frac": 0.5, "bad_groups": [], "early_div
+[serve_smoke] conc32_queueing                  INFO (informative) {"n": 32, "lanes_total": 16, "max_lanes_busy": 16, "max_queued": 16, "exceeds_lanes": true}
+[serve_smoke] lengths_complete                 PASS {"rows": [{"target_tokens": 100, "prompt_tokens": 106, "ok": true, "status": 200}, {"target_tokens": 2000, "prompt_tokens": 2005, "ok": true, "status": 200}, {"target_tokens": 8000, "prompt_tokens": 7
+[serve_smoke] stall_complete                   PASS {"n": 9, "bad": []}
+[serve_smoke] stall_equality                   PASS {"exact": 9, "n": 9, "exact_frac": 1.0, "min_exact_frac": 0.75, "group_exact_frac": {"stall": 1.0}, "min_group_exact_frac": 0.5, "bad_groups": [], "early_divergences": [], "max_early": 1, "early_chars
+[serve_smoke] stall_covered                    PASS {"covered": true, "uncovered_after_s": null, "long_ttft_s": 20.43935563135892, "long_status": 200, "short_max_tokens": 1024}
+[serve_smoke] cancel_prefill_frees_lane        PASS {"mid_prefill": true, "prefill_cancelled_total": 1.0, "prefilling_seen": 1, "bg_status": 200, "bg_tokens": 256, "settle_s": 0.001, "health": {"ready": true, "lanes_busy": 0, "lanes_live": 0, "lanes_to
+[serve_smoke] cancel_frees_lane                PASS {"status": 200, "disconnected": true, "events": 20, "max_tokens": 2000, "settle_s": 0.103, "health": {"ready": true, "lanes_busy": 0, "lanes_live": 0, "lanes_total": 16, "queued": 0, "prefilling": 0, 
+[serve_smoke] health_after                     PASS {"status": 200, "ready": true, "lanes_busy": 0, "queued": 0}
+[serve_smoke] live_compiles_zero               PASS {"status": 200, "live_compiles": 0.0, "live_metric_present": false, "compile_watch_present": true, "metrics_chars": 1345}
+[serve_smoke] garbage_detector                 PASS {"n_texts": 132, "bad": []}
+[serve_smoke] verdict PASS gating_failed=[] skipped=[] -> lc3-q-r3-20261205-015512.json
+EXIT 0

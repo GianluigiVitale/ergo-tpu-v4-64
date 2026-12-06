@@ -1,0 +1,83 @@
+{
+ "status": "PASS",
+ "seal_status": "PASS",
+ "run_id": "lc3v3o-20261205-112658",
+ "contract_sha": "f53889c26aea304d397f14ede34ceb89b3002f95",
+ "l5_oracle_sha256": "329fd8bb80f0e051b758d45751c6449ef767b2d1f73642a93207bd72cd9279b2",
+ "launch_commit": "d35442724e1f8143d4d9bbaadbaa81e0cdbc4970",
+ "n_compared": 1599,
+ "n_expected": 1599,
+ "n_lanes": 630,
+ "n_sequences": 37,
+ "health": true,
+ "per_sequence_fail": [],
+ "pooled": {
+  "n_off_argmax": 13,
+  "n_bad": 0,
+  "bad_allowed": 1,
+  "counts_unknown": 0,
+  "ok": true
+ },
+ "control": {
+  "bad": 1518,
+  "ok": false
+ },
+ "control_failing_sequences": 37,
+ "serving_defects": [],
+ "n_serving_defects": 0,
+ "text_check": {
+  "ok": true,
+  "n_checked": 642,
+  "n_bad": 0,
+  "n_missing_text": 0,
+  "error": null
+ },
+ "sources": [
+  {
+   "label": "lc3v3-o-r1-20261205-113123",
+   "sha256": "c4c48954ede473bd31c04e2f2290d23187a4c56f73fe6f04275d70849db5afc7",
+   "spec": false,
+   "verdict": "PASS"
+  },
+  {
+   "label": "lc3v3-o-r2-20261205-115943",
+   "sha256": "61dc34e09ef3d1fe02794cbd544a6c374937e92698d9f3daa07b6f1292b6e40e",
+   "spec": false,
+   "verdict": "PASS"
+  },
+  {
+   "label": "lc3v3-o-r3-20261205-120908",
+   "sha256": "14cbb9b474ff69257d1780dfccae0e02a4bbccddd47b2910efe346007bd81084",
+   "spec": false,
+   "verdict": "PASS"
+  },
+  {
+   "label": "lc3v3-q-r1-20261205-114054",
+   "sha256": "d7a8aa8dd2a0653f95832cbbfa3221bc5032309b41982e073dff04ac3125e173",
+   "spec": false,
+   "verdict": "PASS"
+  },
+  {
+   "label": "lc3v3-q-r2-20261205-115022",
+   "sha256": "15b702cb118e3b631155e8d6f9d3d87605fa66bc5ff8655da56a3b719a11c90d",
+   "spec": false,
+   "verdict": "PASS"
+  },
+  {
+   "label": "lc3v3-q-r3-20261205-121831",
+   "sha256": "9e11f9b9de97fbaa7a6d1fd7c7586cdb784231bbda504ad9f813824572949bff",
+   "spec": false,
+   "verdict": "PASS"
+  }
+ ],
+ "reader_invalid": [],
+ "bars_overridden": [],
+ "invalid_reasons": [],
+ "prep_invalid_reasons": [],
+ "arms": "lc3v3",
+ "failing_lanes": [],
+ "n_failing_lanes": 0,
+ "failing_arms": [],
+ "defect_arms": [],
+ "n_not_oracle_judged": 12
+}

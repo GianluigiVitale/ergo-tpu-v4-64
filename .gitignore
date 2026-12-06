@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/scratch/
+/fixtures/tokenizer/
+*.safetensors
+NUL
+known_hosts*
+id_rsa*
+id_ed25519*

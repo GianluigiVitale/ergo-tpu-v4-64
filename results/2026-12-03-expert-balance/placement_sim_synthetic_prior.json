@@ -1,0 +1,298 @@
+{
+ "label": "[E] PRIOR: synthetic iid routing (no co-activation structure); real npz needed for [M] routing",
+ "assumptions": [
+  "A1 C2 wait = MoE expert-compute imbalance over the expert rows [E]",
+  "A2 row time linear in distinct experts per step [E]",
+  "A3 wait = max_r t_r - mean_r t_r per layer-step [E]",
+  "A4 c calibrated so identity reproduces the measured wait of the arm [E]",
+  "A5 measured wait relies on the unverified min-over-cores wire model [E]",
+  "A6 npz routing representative of serving traffic [E]"
+ ],
+ "tokens": 12288,
+ "moe_layers": 8,
+ "rows": 8,
+ "eval": "held-out half (mesh_sim.split_mask complement); placement search and replica choice on the train half",
+ "search": {
+  "opt_arms": [
+   "b1",
+   "b16"
+  ],
+  "iters": 3000
+ },
+ "imbalance": {
+  "identity": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 12.649000000000001,
+    "imb_per_layer": 1.5811250000000001,
+    "busiest": 2.581125,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 30.110583333333334,
+    "imb_per_layer": 3.763822916666667,
+    "busiest": 13.572958333333332,
+    "mean_row": 9.809135416666667
+   }
+  },
+  "annealed": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 11.952333333333332,
+    "imb_per_layer": 1.4940416666666665,
+    "busiest": 2.4940416666666665,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 25.422583333333336,
+    "imb_per_layer": 3.177822916666667,
+    "busiest": 12.986958333333334,
+    "mean_row": 9.809135416666667
+   }
+  },
+  "identity+rep4": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 11.102666666666668,
+    "imb_per_layer": 1.3878333333333335,
+    "busiest": 2.3878333333333335,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 25.906916666666667,
+    "imb_per_layer": 3.2383645833333334,
+    "busiest": 13.0475,
+    "mean_row": 9.809135416666667
+   }
+  },
+  "identity+rep8": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 10.392000000000001,
+    "imb_per_layer": 1.2990000000000002,
+    "busiest": 2.2990000000000004,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 22.445583333333335,
+    "imb_per_layer": 2.805697916666667,
+    "busiest": 12.614833333333333,
+    "mean_row": 9.809135416666667
+   }
+  },
+  "identity+rep16": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 9.546666666666667,
+    "imb_per_layer": 1.1933333333333334,
+    "busiest": 2.1933333333333334,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 16.97058333333333,
+    "imb_per_layer": 2.1213229166666663,
+    "busiest": 11.930458333333334,
+    "mean_row": 9.809135416666667
+   }
+  },
+  "annealed+rep4": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 10.883666666666667,
+    "imb_per_layer": 1.3604583333333333,
+    "busiest": 2.3604583333333338,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 22.613916666666668,
+    "imb_per_layer": 2.8267395833333335,
+    "busiest": 12.635875,
+    "mean_row": 9.809135416666667
+   }
+  },
+  "annealed+rep8": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 10.238333333333333,
+    "imb_per_layer": 1.2797916666666667,
+    "busiest": 2.279791666666666,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 19.665583333333334,
+    "imb_per_layer": 2.4581979166666668,
+    "busiest": 12.267333333333333,
+    "mean_row": 9.809135416666667
+   }
+  },
+  "annealed+rep16": {
+   "b1": {
+    "n": 3000,
+    "imb_sum_layers": 9.454,
+    "imb_per_layer": 1.18175,
+    "busiest": 2.18175,
+    "mean_row": 1.0
+   },
+   "b16": {
+    "n": 3000,
+    "imb_sum_layers": 14.85025,
+    "imb_per_layer": 1.85628125,
+    "busiest": 11.665416666666667,
+    "mean_row": 9.809135416666667
+   }
+  }
+ },
+ "wait_model": {
+  "b1": {
+   "measured_wait_ms_identity": 2.48,
+   "c_ms_per_expert": 0.024896879984238666,
+   "implied_us_per_Mw": 1.4839696874760786,
+   "rows": {
+    "identity": {
+     "pred_wait_ms": 2.48,
+     "saving_ms": 0.0,
+     "busiest": 2.581,
+     "imb_per_layer": 1.5811,
+     "pred_step_ms": 22.27,
+     "pred_step_gain_pct": 0.0
+    },
+    "annealed": {
+     "pred_wait_ms": 2.343,
+     "saving_ms": 0.137,
+     "busiest": 2.494,
+     "imb_per_layer": 1.494,
+     "pred_step_ms": 22.13,
+     "pred_step_gain_pct": 0.61
+    },
+    "identity+rep4": {
+     "pred_wait_ms": 2.177,
+     "saving_ms": 0.303,
+     "busiest": 2.388,
+     "imb_per_layer": 1.3878,
+     "pred_step_ms": 21.97,
+     "pred_step_gain_pct": 1.36
+    },
+    "identity+rep8": {
+     "pred_wait_ms": 2.037,
+     "saving_ms": 0.443,
+     "busiest": 2.299,
+     "imb_per_layer": 1.299,
+     "pred_step_ms": 21.83,
+     "pred_step_gain_pct": 1.99
+    },
+    "identity+rep16": {
+     "pred_wait_ms": 1.872,
+     "saving_ms": 0.608,
+     "busiest": 2.193,
+     "imb_per_layer": 1.1933,
+     "pred_step_ms": 21.66,
+     "pred_step_gain_pct": 2.73
+    },
+    "annealed+rep4": {
+     "pred_wait_ms": 2.134,
+     "saving_ms": 0.346,
+     "busiest": 2.36,
+     "imb_per_layer": 1.3605,
+     "pred_step_ms": 21.92,
+     "pred_step_gain_pct": 1.55
+    },
+    "annealed+rep8": {
+     "pred_wait_ms": 2.007,
+     "saving_ms": 0.473,
+     "busiest": 2.28,
+     "imb_per_layer": 1.2798,
+     "pred_step_ms": 21.8,
+     "pred_step_gain_pct": 2.12
+    },
+    "annealed+rep16": {
+     "pred_wait_ms": 1.854,
+     "saving_ms": 0.626,
+     "busiest": 2.182,
+     "imb_per_layer": 1.1818,
+     "pred_step_ms": 21.64,
+     "pred_step_gain_pct": 2.81
+    }
+   }
+  },
+  "b16": {
+   "measured_wait_ms_identity": 6.98,
+   "c_ms_per_expert": 0.029436467455215016,
+   "implied_us_per_Mw": 1.754550186110438,
+   "rows": {
+    "identity": {
+     "pred_wait_ms": 6.98,
+     "saving_ms": 0.0,
+     "busiest": 13.573,
+     "imb_per_layer": 3.7638,
+     "pred_step_ms": 56.6,
+     "pred_step_gain_pct": 0.0
+    },
+    "annealed": {
+     "pred_wait_ms": 5.893,
+     "saving_ms": 1.087,
+     "busiest": 12.987,
+     "imb_per_layer": 3.1778,
+     "pred_step_ms": 55.51,
+     "pred_step_gain_pct": 1.92
+    },
+    "identity+rep4": {
+     "pred_wait_ms": 6.006,
+     "saving_ms": 0.974,
+     "busiest": 13.047,
+     "imb_per_layer": 3.2384,
+     "pred_step_ms": 55.63,
+     "pred_step_gain_pct": 1.72
+    },
+    "identity+rep8": {
+     "pred_wait_ms": 5.203,
+     "saving_ms": 1.777,
+     "busiest": 12.615,
+     "imb_per_layer": 2.8057,
+     "pred_step_ms": 54.82,
+     "pred_step_gain_pct": 3.14
+    },
+    "identity+rep16": {
+     "pred_wait_ms": 3.934,
+     "saving_ms": 3.046,
+     "busiest": 11.93,
+     "imb_per_layer": 2.1213,
+     "pred_step_ms": 53.55,
+     "pred_step_gain_pct": 5.38
+    },
+    "annealed+rep4": {
+     "pred_wait_ms": 5.242,
+     "saving_ms": 1.738,
+     "busiest": 12.636,
+     "imb_per_layer": 2.8267,
+     "pred_step_ms": 54.86,
+     "pred_step_gain_pct": 3.07
+    },
+    "annealed+rep8": {
+     "pred_wait_ms": 4.559,
+     "saving_ms": 2.421,
+     "busiest": 12.267,
+     "imb_per_layer": 2.4582,
+     "pred_step_ms": 54.18,
+     "pred_step_gain_pct": 4.28
+    },
+    "annealed+rep16": {
+     "pred_wait_ms": 3.442,
+     "saving_ms": 3.538,
+     "busiest": 11.665,
+     "imb_per_layer": 1.8563,
+     "pred_step_ms": 53.06,
+     "pred_step_gain_pct": 6.25
+    }
+   }
+  }
+ },
+ "seconds": 3.9,
+ "source": "synthetic lognormal sigma=1.2 (fitted to perf1 b16 busiest 13.8 [M])"
+}

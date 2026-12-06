@@ -1,0 +1,613 @@
+{
+ "planned": [
+  {
+   "job": "engine-65-d10a89d6",
+   "variant": "engine",
+   "len": 65,
+   "taps": false,
+   "key": "3fe508054e95300eb9631b25846ffb6249533ea9a27394fe7b0c8918a8e6eee6"
+  },
+  {
+   "job": "engine-pert-65-d10a89d6",
+   "variant": "engine-pert",
+   "len": 65,
+   "taps": false,
+   "key": "fbc500fa602852226cf16eb9bf28de858770bf6a6d08a23aa3a2ae25fa16817f"
+  },
+  {
+   "job": "engine-987-ec501cab",
+   "variant": "engine",
+   "len": 987,
+   "taps": true,
+   "key": "4ce6365c5c48db8d85c9519a9a17525e882b7002d0e218e6ffe652849c69e1ac"
+  },
+  {
+   "job": "engine-pert-987-ec501cab",
+   "variant": "engine-pert",
+   "len": 987,
+   "taps": true,
+   "key": "3e189bc49fc647a4c46ad04633f7f147b36623ec733e4acdb3abda3c89b847e2"
+  },
+  {
+   "job": "engine-1030-24453ffc",
+   "variant": "engine",
+   "len": 1030,
+   "taps": false,
+   "key": "29c686733ae8d414b34c90ede0d90a9ee8b3c6983aa674534a591bb0ee26dafa"
+  },
+  {
+   "job": "engine-2100-a98cf870",
+   "variant": "engine",
+   "len": 2100,
+   "taps": false,
+   "key": "78fb6e137127e846f988860fd1a76988979ea115f35d2ab1157d1ed680f2d009"
+  },
+  {
+   "job": "engine-70-285664d8",
+   "variant": "engine",
+   "len": 70,
+   "taps": false,
+   "key": "0a2f62da221c7be8de61eb4d16de4f20a60ad1165070bf17ef6e79850713ded9"
+  }
+ ],
+ "computed": [
+  {
+   "job": "engine-65-d10a89d6",
+   "file": "3fe508054e95300eb9631b25846ffb6249533ea9a27394fe7b0c8918a8e6eee6.npz",
+   "bytes": 49218
+  },
+  {
+   "job": "engine-pert-65-d10a89d6",
+   "file": "fbc500fa602852226cf16eb9bf28de858770bf6a6d08a23aa3a2ae25fa16817f.npz",
+   "bytes": 49220
+  },
+  {
+   "job": "engine-987-ec501cab",
+   "file": "4ce6365c5c48db8d85c9519a9a17525e882b7002d0e218e6ffe652849c69e1ac.npz",
+   "bytes": 3139914837
+  },
+  {
+   "job": "engine-pert-987-ec501cab",
+   "file": "3e189bc49fc647a4c46ad04633f7f147b36623ec733e4acdb3abda3c89b847e2.npz",
+   "bytes": 3139914840
+  },
+  {
+   "job": "engine-1030-24453ffc",
+   "file": "29c686733ae8d414b34c90ede0d90a9ee8b3c6983aa674534a591bb0ee26dafa.npz",
+   "bytes": 728582
+  },
+  {
+   "job": "engine-2100-a98cf870",
+   "file": "78fb6e137127e846f988860fd1a76988979ea115f35d2ab1157d1ed680f2d009.npz",
+   "bytes": 1481862
+  },
+  {
+   "job": "engine-70-285664d8",
+   "file": "0a2f62da221c7be8de61eb4d16de4f20a60ad1165070bf17ef6e79850713ded9.npz",
+   "bytes": 52737
+  }
+ ],
+ "skipped_existing": 0,
+ "key_params": {
+  "index_sha": "0765a4df079ca7441a5663f8a9e3949aa51041e1d5f063ae6da95a5d73a500ba",
+  "mode": "engine",
+  "mxfp8_act": true,
+  "shared_layout": "in_out",
+  "round_route_bf16": false,
+  "code_sha": "244be48e3b187a43dafb19e732fca0a61d7676a4933cb67ca327d71fcf613bb3"
+ },
+ "stream": {
+  "resumed_from": 5,
+  "bytes_read": 567477620736,
+  "read_s": 67822.615,
+  "dequantized": 29696,
+  "read_mb_s": 8.4
+ },
+ "ckpt_dir": "/dev/shm/ergo/oracle-ckpt/86e812a469a9afc353d2ed7920898dcb",
+ "wall_s": 4425.7,
+ "uploads": [
+  {
+   "file": "3fe508054e95300eb9631b25846ffb6249533ea9a27394fe7b0c8918a8e6eee6.npz",
+   "bytes": 49218,
+   "s": 1.359,
+   "ok": true,
+   "mb_s": 0.0
+  },
+  {
+   "file": "fbc500fa602852226cf16eb9bf28de858770bf6a6d08a23aa3a2ae25fa16817f.npz",
+   "bytes": 49220,
+   "s": 1.32,
+   "ok": true,
+   "mb_s": 0.0
+  },
+  {
+   "file": "4ce6365c5c48db8d85c9519a9a17525e882b7002d0e218e6ffe652849c69e1ac.npz",
+   "bytes": 3139914837,
+   "s": 4.538,
+   "ok": true,
+   "mb_s": 691.8
+  },
+  {
+   "file": "3e189bc49fc647a4c46ad04633f7f147b36623ec733e4acdb3abda3c89b847e2.npz",
+   "bytes": 3139914840,
+   "s": 4.716,
+   "ok": true,
+   "mb_s": 665.8
+  },
+  {
+   "file": "29c686733ae8d414b34c90ede0d90a9ee8b3c6983aa674534a591bb0ee26dafa.npz",
+   "bytes": 728582,
+   "s": 1.266,
+   "ok": true,
+   "mb_s": 0.6
+  },
+  {
+   "file": "78fb6e137127e846f988860fd1a76988979ea115f35d2ab1157d1ed680f2d009.npz",
+   "bytes": 1481862,
+   "s": 1.213,
+   "ok": true,
+   "mb_s": 1.2
+  },
+  {
+   "file": "0a2f62da221c7be8de61eb4d16de4f20a60ad1165070bf17ef6e79850713ded9.npz",
+   "bytes": 52737,
+   "s": 1.244,
+   "ok": true,
+   "mb_s": 0.0
+  }
+ ],
+ "cache_errors": [],
+ "floors": {
+  "F": 1.0064296125077639,
+  "F_sglang": null,
+  "mxfp8_delta": null,
+  "n_rows": {
+   "F": 1050,
+   "F_sglang": 0,
+   "mxfp8_delta": 0
+  },
+  "l2_bars": {
+   "dense": 0.02104277794962888,
+   "moe": 1.531902674478349
+  },
+  "l2_max_added_rel_err": {
+   "dense": 0.00526069448740722,
+   "moe": 0.38297566861958726
+  },
+  "per_prompt": [
+   {
+    "len": 65,
+    "F": 1.88518509132687
+   },
+   {
+    "len": 987,
+    "F": 0.9064186199466074
+   }
+  ],
+  "per_layer": [
+   {
+    "len": 987,
+    "layer": 0,
+    "kind": "dense",
+    "added_rel_err": 0.00526069448740722
+   },
+   {
+    "len": 987,
+    "layer": 1,
+    "kind": "moe",
+    "added_rel_err": 0.0035270226736425687
+   },
+   {
+    "len": 987,
+    "layer": 2,
+    "kind": "moe",
+    "added_rel_err": 0.0077419627276761015
+   },
+   {
+    "len": 987,
+    "layer": 3,
+    "kind": "moe",
+    "added_rel_err": 0.012482916892891634
+   },
+   {
+    "len": 987,
+    "layer": 4,
+    "kind": "moe",
+    "added_rel_err": 0.011002680612873447
+   },
+   {
+    "len": 987,
+    "layer": 5,
+    "kind": "moe",
+    "added_rel_err": 0.008662100423473689
+   },
+   {
+    "len": 987,
+    "layer": 6,
+    "kind": "moe",
+    "added_rel_err": 0.010481031508199954
+   },
+   {
+    "len": 987,
+    "layer": 7,
+    "kind": "moe",
+    "added_rel_err": 0.007689774327930314
+   },
+   {
+    "len": 987,
+    "layer": 8,
+    "kind": "moe",
+    "added_rel_err": 0.00643776153541198
+   },
+   {
+    "len": 987,
+    "layer": 9,
+    "kind": "moe",
+    "added_rel_err": 0.01075314027980144
+   },
+   {
+    "len": 987,
+    "layer": 10,
+    "kind": "moe",
+    "added_rel_err": 0.019328974044804166
+   },
+   {
+    "len": 987,
+    "layer": 11,
+    "kind": "moe",
+    "added_rel_err": 0.011846767361698277
+   },
+   {
+    "len": 987,
+    "layer": 12,
+    "kind": "moe",
+    "added_rel_err": 0.015973280346824922
+   },
+   {
+    "len": 987,
+    "layer": 13,
+    "kind": "moe",
+    "added_rel_err": 0.03030789457251505
+   },
+   {
+    "len": 987,
+    "layer": 14,
+    "kind": "moe",
+    "added_rel_err": 0.0330023272760444
+   },
+   {
+    "len": 987,
+    "layer": 15,
+    "kind": "moe",
+    "added_rel_err": 0.03438616872699376
+   },
+   {
+    "len": 987,
+    "layer": 16,
+    "kind": "moe",
+    "added_rel_err": 0.02718815705935634
+   },
+   {
+    "len": 987,
+    "layer": 17,
+    "kind": "moe",
+    "added_rel_err": 0.14925766558932677
+   },
+   {
+    "len": 987,
+    "layer": 18,
+    "kind": "moe",
+    "added_rel_err": 0.27374527029389784
+   },
+   {
+    "len": 987,
+    "layer": 19,
+    "kind": "moe",
+    "added_rel_err": 0.2914880166499306
+   },
+   {
+    "len": 987,
+    "layer": 20,
+    "kind": "moe",
+    "added_rel_err": 0.2279682362018681
+   },
+   {
+    "len": 987,
+    "layer": 21,
+    "kind": "moe",
+    "added_rel_err": 0.12427736151754258
+   },
+   {
+    "len": 987,
+    "layer": 22,
+    "kind": "moe",
+    "added_rel_err": 0.10752291480835968
+   },
+   {
+    "len": 987,
+    "layer": 23,
+    "kind": "moe",
+    "added_rel_err": 0.22370246638152808
+   },
+   {
+    "len": 987,
+    "layer": 24,
+    "kind": "moe",
+    "added_rel_err": 0.11754983333427213
+   },
+   {
+    "len": 987,
+    "layer": 25,
+    "kind": "moe",
+    "added_rel_err": 0.03471361036656099
+   },
+   {
+    "len": 987,
+    "layer": 26,
+    "kind": "moe",
+    "added_rel_err": 0.07469020923275825
+   },
+   {
+    "len": 987,
+    "layer": 27,
+    "kind": "moe",
+    "added_rel_err": 0.07932090677378938
+   },
+   {
+    "len": 987,
+    "layer": 28,
+    "kind": "moe",
+    "added_rel_err": 0.1004621158055826
+   },
+   {
+    "len": 987,
+    "layer": 29,
+    "kind": "moe",
+    "added_rel_err": 0.02799031155908952
+   },
+   {
+    "len": 987,
+    "layer": 30,
+    "kind": "moe",
+    "added_rel_err": 0.035895865140118347
+   },
+   {
+    "len": 987,
+    "layer": 31,
+    "kind": "moe",
+    "added_rel_err": 0.09037744581358371
+   },
+   {
+    "len": 987,
+    "layer": 32,
+    "kind": "moe",
+    "added_rel_err": 0.023515675801232944
+   },
+   {
+    "len": 987,
+    "layer": 33,
+    "kind": "moe",
+    "added_rel_err": 0.04393759188438734
+   },
+   {
+    "len": 987,
+    "layer": 34,
+    "kind": "moe",
+    "added_rel_err": 0.031008405650958866
+   },
+   {
+    "len": 987,
+    "layer": 35,
+    "kind": "moe",
+    "added_rel_err": 0.03746039101884563
+   },
+   {
+    "len": 987,
+    "layer": 36,
+    "kind": "moe",
+    "added_rel_err": 0.02814533956322793
+   },
+   {
+    "len": 987,
+    "layer": 37,
+    "kind": "moe",
+    "added_rel_err": 0.020588903427876646
+   },
+   {
+    "len": 987,
+    "layer": 38,
+    "kind": "moe",
+    "added_rel_err": 0.028879224059066663
+   },
+   {
+    "len": 987,
+    "layer": 39,
+    "kind": "moe",
+    "added_rel_err": 0.02287605036239251
+   },
+   {
+    "len": 987,
+    "layer": 40,
+    "kind": "moe",
+    "added_rel_err": 0.020703647728365766
+   },
+   {
+    "len": 987,
+    "layer": 41,
+    "kind": "moe",
+    "added_rel_err": 0.021477822854315022
+   },
+   {
+    "len": 987,
+    "layer": 42,
+    "kind": "moe",
+    "added_rel_err": 0.017273229974998087
+   },
+   {
+    "len": 987,
+    "layer": 43,
+    "kind": "moe",
+    "added_rel_err": 0.055553736965666685
+   },
+   {
+    "len": 987,
+    "layer": 44,
+    "kind": "moe",
+    "added_rel_err": 0.026152533520939585
+   },
+   {
+    "len": 987,
+    "layer": 45,
+    "kind": "moe",
+    "added_rel_err": 0.014995864445975544
+   },
+   {
+    "len": 987,
+    "layer": 46,
+    "kind": "moe",
+    "added_rel_err": 0.015231513351979219
+   },
+   {
+    "len": 987,
+    "layer": 47,
+    "kind": "moe",
+    "added_rel_err": 0.026226279592585684
+   },
+   {
+    "len": 987,
+    "layer": 48,
+    "kind": "moe",
+    "added_rel_err": 0.03803895021899671
+   },
+   {
+    "len": 987,
+    "layer": 49,
+    "kind": "moe",
+    "added_rel_err": 0.026302860753446785
+   },
+   {
+    "len": 987,
+    "layer": 50,
+    "kind": "moe",
+    "added_rel_err": 0.02718517186067338
+   },
+   {
+    "len": 987,
+    "layer": 51,
+    "kind": "moe",
+    "added_rel_err": 0.027554103502868858
+   },
+   {
+    "len": 987,
+    "layer": 52,
+    "kind": "moe",
+    "added_rel_err": 0.02305350536706641
+   },
+   {
+    "len": 987,
+    "layer": 53,
+    "kind": "moe",
+    "added_rel_err": 0.030657142254667032
+   },
+   {
+    "len": 987,
+    "layer": 54,
+    "kind": "moe",
+    "added_rel_err": 0.042741562812719854
+   },
+   {
+    "len": 987,
+    "layer": 55,
+    "kind": "moe",
+    "added_rel_err": 0.04643858909083702
+   },
+   {
+    "len": 987,
+    "layer": 56,
+    "kind": "moe",
+    "added_rel_err": 0.04993710379794072
+   },
+   {
+    "len": 987,
+    "layer": 57,
+    "kind": "moe",
+    "added_rel_err": 0.03982548682575154
+   },
+   {
+    "len": 987,
+    "layer": 58,
+    "kind": "moe",
+    "added_rel_err": 0.06906205114318385
+   },
+   {
+    "len": 987,
+    "layer": 59,
+    "kind": "moe",
+    "added_rel_err": 0.053945723943544646
+   },
+   {
+    "len": 987,
+    "layer": 60,
+    "kind": "moe",
+    "added_rel_err": 0.029261856961382886
+   },
+   {
+    "len": 987,
+    "layer": 61,
+    "kind": "moe",
+    "added_rel_err": 0.38297566861958726
+   },
+   {
+    "len": 987,
+    "layer": 62,
+    "kind": "moe",
+    "added_rel_err": 0.35924364221623456
+   },
+   {
+    "len": 987,
+    "layer": 63,
+    "kind": "moe",
+    "added_rel_err": 0.2557130656448459
+   }
+  ],
+  "missing_entries": []
+ },
+ "gates_md": {
+  "F": 1.0064296125077639,
+  "F_sglang": null,
+  "mxfp8_delta": null,
+  "l2_bars": {
+   "dense": 0.02104277794962888,
+   "moe": 1.531902674478349
+  }
+ },
+ "ok": true,
+ "ckpt_removed": true,
+ "priority": {
+  "nice": 19,
+  "oom_score_adj": 1000
+ },
+ "argv": [
+  "--prompts",
+  "/dev/shm/ergo/runs/b6-oracle/gate_prompts_v2.json",
+  "--sets",
+  "prefill_prompts,layer_prompts",
+  "--modes",
+  "engine,engine-pert",
+  "--mxfp8",
+  "on",
+  "--pert-prompts",
+  "65,987",
+  "--store-f32",
+  "--job-threads",
+  "7",
+  "--dequant-cache-gb",
+  "80",
+  "--cache-dir",
+  "/dev/shm/ergo/oracle-cache",
+  "--upload",
+  "gs://YOUR_BUCKET/ergo-tpu/oracle-cache/",
+  "--out",
+  "/dev/shm/ergo/runs/b6-oracle/b6a.json"
+ ]
+}

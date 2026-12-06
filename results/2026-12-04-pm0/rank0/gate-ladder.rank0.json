@@ -1,0 +1,31 @@
+{
+ "steps": [
+  {
+   "step": "prefill_bench",
+   "status": "PASS",
+   "live_compiled": [],
+   "n_compared": 60,
+   "n_expected": 60,
+   "contract_sha": "f53889c26aea304d397f14ede34ceb89b3002f95"
+  },
+  {
+   "step": "ici_bench",
+   "status": "PASS",
+   "live_compiled": [],
+   "n_compared": 18,
+   "n_expected": 18,
+   "contract_sha": "f53889c26aea304d397f14ede34ceb89b3002f95"
+  }
+ ],
+ "requires": {},
+ "live_compiles_in_gating_steps": [],
+ "n_compared": 2,
+ "n_expected": 2,
+ "ok": true,
+ "run_id": "pm0-20261204-222653",
+ "contract_sha": "f53889c26aea304d397f14ede34ceb89b3002f95",
+ "contract_path": "/dev/shm/ergo/src/147b71c66863/docs/GATES.md",
+ "invalid_reasons": [],
+ "status": "PASS",
+ "gate": "ladder"
+}

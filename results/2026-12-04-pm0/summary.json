@@ -1,0 +1,102 @@
+{
+ "run_id": "pm0-20261204-222653",
+ "rung": "pm0",
+ "date": "2026-12-04",
+ "mode": "gate:ladder",
+ "gate": "ladder",
+ "num_processes": 8,
+ "ranks_with_receipt": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "ranks_missing_receipt": [],
+ "commit": [
+  "147b71c668635c735c682a4dc6fe80fb738c41e8"
+ ],
+ "contract_sha": [
+  "f53889c26aea304d397f14ede34ceb89b3002f95"
+ ],
+ "prompt_sha": null,
+ "load_s": {
+  "min": 69.894592,
+  "min_rank": 4,
+  "max": 70.320515,
+  "max_rank": 2,
+  "median": 69.968627,
+  "n": 8
+ },
+ "load_gb_per_s": {
+  "min": 1.4001,
+  "min_rank": 2,
+  "max": 1.404,
+  "max_rank": 1,
+  "median": 1.402,
+  "n": 8
+ },
+ "load_verify": [
+  "standard"
+ ],
+ "compile_startup_s": {
+  "min": 135.610384,
+  "min_rank": 0,
+  "max": 159.087153,
+  "max_rank": 2,
+  "median": 140.2939225,
+  "n": 8
+ },
+ "compile_cache": {
+  "hits": 40,
+  "misses": 40,
+  "hits_per_rank": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 5,
+   "4": 5,
+   "5": 5,
+   "6": 5,
+   "7": 5
+  }
+ },
+ "hbm_min_free_bytes": {
+  "min": 11873338880,
+  "min_rank": 0,
+  "max": 12158553600,
+  "max_rank": 2,
+  "median": 11873338880.0,
+  "n": 8
+ },
+ "hbm_min_largest_free_block_bytes": {
+  "min": 11375472128,
+  "min_rank": 0,
+  "max": 11719705600,
+  "max_rank": 2,
+  "median": 11425804800.0,
+  "n": 8
+ },
+ "verdict": "PASS",
+ "ladder_steps": {
+  "prefill_bench": "PASS",
+  "ici_bench": "PASS"
+ },
+ "load_sweep": null,
+ "diffs": [],
+ "missing": [],
+ "optional_missing": [
+  "rank0/xprof_manifest.json",
+  "rank1/xprof_manifest.json",
+  "rank2/xprof_manifest.json",
+  "rank3/xprof_manifest.json",
+  "rank4/xprof_manifest.json",
+  "rank5/xprof_manifest.json",
+  "rank6/xprof_manifest.json",
+  "rank7/xprof_manifest.json"
+ ],
+ "labels": "[M] read from the per-rank receipts / gate JSONs of the pod run; not merged into R1 (operator)"
+}

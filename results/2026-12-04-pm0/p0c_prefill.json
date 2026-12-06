@@ -1,0 +1,582 @@
+{
+ "categories": [
+  "all-reduce",
+  "all-gather",
+  "MXFP4",
+  "attention",
+  "glue",
+  "copy",
+  "control",
+  "gap"
+ ],
+ "entries": [
+  {
+   "arm": "rank0/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank0/xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-0.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 264.27209182900003,
+    "all-gather": 53.638469978500005,
+    "MXFP4": 136.59259213625,
+    "attention": 4.8898730433125,
+    "glue": 71.26168964862501,
+    "copy": 10.172162514062501,
+    "control": 0.8710084945000001,
+    "gap": 667.2697389404375
+   },
+   "per_token_ms": {
+    "all-reduce": 0.25807821467675784,
+    "all-gather": 0.05238131833837891,
+    "MXFP4": 0.13339120325805665,
+    "attention": 0.004775266643859863,
+    "glue": 0.06959149379748536,
+    "copy": 0.009933752455139161,
+    "control": 0.0008505942329101563,
+    "gap": 0.651630604434021
+   },
+   "shares": {
+    "all-reduce": 0.21859319142859437,
+    "all-gather": 0.04436716815158049,
+    "MXFP4": 0.11298283687059651,
+    "attention": 0.004044668306897766,
+    "glue": 0.058944249690074856,
+    "copy": 0.008413924649743254,
+    "control": 0.0007204564252564676,
+    "gap": 0.5519335044772562
+   },
+   "sum_per_step_ms": 1208.9676265846877,
+   "module_ms_per_step": 1208.9676265846877,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 317.3752847975,
+    "wait_ms_per_step": 0.5352770100000157
+   },
+   "slowest_core": {
+    "core": "/device:TPU:4",
+    "per_step_ms": {
+     "all-reduce": 264.351714887,
+     "all-gather": 53.5576049565,
+     "MXFP4": 136.58857186900002,
+     "attention": 4.888984956000001,
+     "glue": 71.2542095595,
+     "copy": 10.1844105815,
+     "control": 0.8690190765000001,
+     "gap": 667.3923673730001
+    },
+    "module_ms_per_step": 1209.0868832590002,
+    "collective_wire_ms_per_step": 317.3752847975,
+    "collective_wait_ms_per_step": 0.5340350460000423,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.1710279842042,
+   "coverage": 2.242271123329175,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.87251757527559,
+   "coverage_ok": true
+  },
+  {
+   "arm": "rank1/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank1/xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-1.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 264.65461286781255,
+    "all-gather": 53.638625780625006,
+    "MXFP4": 136.17865850231252,
+    "attention": 4.8917458698125005,
+    "glue": 71.296153108875,
+    "copy": 10.172757373000001,
+    "control": 0.8711530008125,
+    "gap": 665.62971464525
+   },
+   "per_token_ms": {
+    "all-reduce": 0.2584517703787232,
+    "all-gather": 0.05238147048889161,
+    "MXFP4": 0.13298697119366457,
+    "attention": 0.00477709557598877,
+    "glue": 0.06962514952038575,
+    "copy": 0.009934333372070314,
+    "control": 0.000850735352355957,
+    "gap": 0.650029018208252
+   },
+   "shares": {
+    "all-reduce": 0.21920590305207865,
+    "all-gather": 0.04442735108715883,
+    "MXFP4": 0.11279291711544756,
+    "attention": 0.004051694241313331,
+    "glue": 0.05905257972652916,
+    "copy": 0.008425806156614932,
+    "control": 0.0007215513010348031,
+    "gap": 0.5513221973198228
+   },
+   "sum_per_step_ms": 1207.3334211485,
+   "module_ms_per_step": 1207.3334211485,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 317.8406247405,
+    "wait_ms_per_step": 0.45261390793751843
+   },
+   "slowest_core": {
+    "core": "/device:TPU:4",
+    "per_step_ms": {
+     "all-reduce": 264.59193719,
+     "all-gather": 53.686449675000006,
+     "MXFP4": 136.1748429435,
+     "attention": 4.892896202,
+     "glue": 71.299694176,
+     "copy": 10.185286164,
+     "control": 0.8689796430000001,
+     "gap": 665.7256405510001
+    },
+    "module_ms_per_step": 1207.4257265445,
+    "collective_wire_ms_per_step": 317.8406247405,
+    "collective_wait_ms_per_step": 0.4377621245000114,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.147177661237,
+   "coverage": 2.2393392215939696,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.872503043482399,
+   "coverage_ok": true
+  },
+  {
+   "arm": "rank2/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank2/xprof/prod1024/plugins/profile/2026_12_04_22_52_19/t1v-n-xxxxxxxx-w-2.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 264.06455860506253,
+    "all-gather": 53.586266757375,
+    "MXFP4": 136.8250720235625,
+    "attention": 4.891270613250001,
+    "glue": 71.29170159212501,
+    "copy": 10.172468726875001,
+    "control": 0.8716797671250001,
+    "gap": 486.70579304287503
+   },
+   "per_token_ms": {
+    "all-reduce": 0.2578755455127564,
+    "all-gather": 0.052330338630249024,
+    "MXFP4": 0.13361823439801027,
+    "attention": 0.004776631458251954,
+    "glue": 0.06962080233605958,
+    "copy": 0.009934051491088869,
+    "control": 0.0008512497725830079,
+    "gap": 0.47529862601843265
+   },
+   "shares": {
+    "all-reduce": 0.2567700273934465,
+    "all-gather": 0.0521059973208382,
+    "MXFP4": 0.1330454100966463,
+    "attention": 0.004756153934429898,
+    "glue": 0.0693223364295295,
+    "copy": 0.0098914639944741,
+    "control": 0.0008476004461384327,
+    "gap": 0.473261010384497
+   },
+   "sum_per_step_ms": 1028.4088111282501,
+   "module_ms_per_step": 1028.4088111282501,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 317.28491599,
+    "wait_ms_per_step": 0.3659093724375282
+   },
+   "slowest_core": {
+    "core": "/device:TPU:0",
+    "per_step_ms": {
+     "all-reduce": 263.897957516,
+     "all-gather": 53.7557551805,
+     "MXFP4": 136.818068336,
+     "attention": 4.890705356000001,
+     "glue": 71.2845575405,
+     "copy": 10.1841752845,
+     "control": 0.8705382565,
+     "gap": 618.1660830385
+    },
+    "module_ms_per_step": 1159.8678405085,
+    "collective_wire_ms_per_step": 317.28491599,
+    "collective_wait_ms_per_step": 0.3687967065000066,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.2149349707845,
+   "coverage": 1.9072335434922085,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.8724003843082307,
+   "coverage_ok": true
+  },
+  {
+   "arm": "rank3/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank3/xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-3.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 264.29057535893753,
+    "all-gather": 53.606204039625005,
+    "MXFP4": 136.59333020075002,
+    "attention": 4.8897837279375,
+    "glue": 71.281986485,
+    "copy": 10.171872295750001,
+    "control": 0.8709226985625,
+    "gap": 665.4239212949376
+   },
+   "per_token_ms": {
+    "all-reduce": 0.25809626499896243,
+    "all-gather": 0.052349808632446294,
+    "MXFP4": 0.13339192402416994,
+    "attention": 0.004775179421813965,
+    "glue": 0.06961131492675782,
+    "copy": 0.00993346903881836,
+    "control": 0.0008505104478149414,
+    "gap": 0.6498280481395875
+   },
+   "shares": {
+    "all-reduce": 0.21894152471615788,
+    "all-gather": 0.0444080309361817,
+    "MXFP4": 0.11315557484255366,
+    "attention": 0.004050756268826183,
+    "glue": 0.05905086393877984,
+    "copy": 0.008426502634931126,
+    "control": 0.0007214829483579474,
+    "gap": 0.5512452637142118
+   },
+   "sum_per_step_ms": 1207.1285961015,
+   "module_ms_per_step": 1207.1285961015,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 317.502962468,
+    "wait_ms_per_step": 0.3938169305624868
+   },
+   "slowest_core": {
+    "core": "/device:TPU:4",
+    "per_step_ms": {
+     "all-reduce": 264.108203264,
+     "all-gather": 53.774321413,
+     "MXFP4": 136.5875837945,
+     "attention": 4.8926633025,
+     "glue": 71.2845989645,
+     "copy": 10.185079031,
+     "control": 0.8685837055000001,
+     "gap": 665.6775457125001
+    },
+    "module_ms_per_step": 1207.3785791875,
+    "collective_wire_ms_per_step": 317.502962468,
+    "collective_wait_ms_per_step": 0.37956220899997106,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.0781705999482,
+   "coverage": 2.239245923755489,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.8726428076247681,
+   "coverage_ok": true
+  },
+  {
+   "arm": "rank4/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank4/xprof/prod1024/plugins/profile/2026_12_04_22_52_18/t1v-n-xxxxxxxx-w-4.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 267.6949411974375,
+    "all-gather": 53.56637161306251,
+    "MXFP4": 133.2049692339375,
+    "attention": 4.8894371374375005,
+    "glue": 71.2866406493125,
+    "copy": 10.17241733825,
+    "control": 0.8715431117500001,
+    "gap": 664.4655938549375
+   },
+   "per_token_ms": {
+    "all-reduce": 0.2614208410131226,
+    "all-gather": 0.052310909778381355,
+    "MXFP4": 0.1300829777675171,
+    "attention": 0.004774840954528809,
+    "glue": 0.06961586000909424,
+    "copy": 0.009934001306884765,
+    "control": 0.0008511163200683595,
+    "gap": 0.6488921814989624
+   },
+   "shares": {
+    "all-reduce": 0.22194131440662437,
+    "all-gather": 0.0444109659697618,
+    "MXFP4": 0.11043797026955937,
+    "attention": 0.0040537490179580185,
+    "glue": 0.059102539086355224,
+    "copy": 0.00843377788405346,
+    "control": 0.0007225815434486295,
+    "gap": 0.5508971018222392
+   },
+   "sum_per_step_ms": 1206.151914136125,
+   "module_ms_per_step": 1206.151914136125,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 320.9588688735,
+    "wait_ms_per_step": 0.3024439369999925
+   },
+   "slowest_core": {
+    "core": "/device:TPU:4",
+    "per_step_ms": {
+     "all-reduce": 267.7726848335,
+     "all-gather": 53.5041671875,
+     "MXFP4": 133.198620825,
+     "attention": 4.8920941075,
+     "glue": 71.275129288,
+     "copy": 10.1838775765,
+     "control": 0.8693129610000001,
+     "gap": 664.5342281940001
+    },
+    "module_ms_per_step": 1206.2301149730001,
+    "collective_wire_ms_per_step": 320.9588688735,
+    "collective_wait_ms_per_step": 0.31798314750000145,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.1215494601057,
+   "coverage": 2.23725413191887,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.8725299148270903,
+   "coverage_ok": true
+  },
+  {
+   "arm": "rank5/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank5/xprof/prod1024/plugins/profile/2026_12_04_22_52_17/t1v-n-xxxxxxxx-w-5.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 266.471044203875,
+    "all-gather": 53.5963524878125,
+    "MXFP4": 134.29650750300002,
+    "attention": 4.891302228250001,
+    "glue": 71.29421393143751,
+    "copy": 10.172073406125001,
+    "control": 0.8716878163125,
+    "gap": 664.47331593875
+   },
+   "per_token_ms": {
+    "all-reduce": 0.2602256291053467,
+    "all-gather": 0.0523401879763794,
+    "MXFP4": 0.13114893310839845,
+    "attention": 0.004776662332275391,
+    "glue": 0.06962325579241944,
+    "copy": 0.009933665435668947,
+    "control": 0.0008512576331176758,
+    "gap": 0.6488997225964356
+   },
+   "shares": {
+    "all-reduce": 0.2209422488335363,
+    "all-gather": 0.044438969657326806,
+    "MXFP4": 0.11135083163295241,
+    "attention": 0.0040555825390439434,
+    "glue": 0.05911300419860768,
+    "copy": 0.008434090016660747,
+    "control": 0.0007227526990494586,
+    "gap": 0.5509425204228227
+   },
+   "sum_per_step_ms": 1206.0664975155626,
+   "module_ms_per_step": 1206.0664975155626,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 319.5991289285,
+    "wait_ms_per_step": 0.4682677631874981
+   },
+   "slowest_core": {
+    "core": "/device:TPU:4",
+    "per_step_ms": {
+     "all-reduce": 266.504836985,
+     "all-gather": 53.67774727450001,
+     "MXFP4": 134.290845762,
+     "attention": 4.8909959425,
+     "glue": 71.28238353100001,
+     "copy": 10.184418093500001,
+     "control": 0.8701401910000001,
+     "gap": 664.586860774
+    },
+    "module_ms_per_step": 1206.2882285535002,
+    "collective_wire_ms_per_step": 319.5991289285,
+    "collective_wait_ms_per_step": 0.5834553309999819,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.2173023096154,
+   "coverage": 2.236698437438208,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.8721881987669085,
+   "coverage_ok": true
+  },
+  {
+   "arm": "rank6/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank6/xprof/prod1024/plugins/profile/2026_12_04_22_52_19/t1v-n-xxxxxxxx-w-6.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 269.41180980618753,
+    "all-gather": 53.516647289000005,
+    "MXFP4": 131.5004115650625,
+    "attention": 4.8908239003125,
+    "glue": 71.2913781496875,
+    "copy": 10.1740470574375,
+    "control": 0.8717820456875001,
+    "gap": 502.29591170562503
+   },
+   "per_token_ms": {
+    "all-reduce": 0.263097470513855,
+    "all-gather": 0.05226235086816407,
+    "MXFP4": 0.12841837066900635,
+    "attention": 0.004776195215148926,
+    "glue": 0.0696204864743042,
+    "copy": 0.009935592829528809,
+    "control": 0.0008513496539916993,
+    "gap": 0.49052335127502444
+   },
+   "shares": {
+    "all-reduce": 0.25806895372424044,
+    "all-gather": 0.0512634735004265,
+    "MXFP4": 0.1259639421572353,
+    "attention": 0.004684908978975901,
+    "glue": 0.06828984736001163,
+    "copy": 0.009745696304638316,
+    "control": 0.000835078018918323,
+    "gap": 0.4811480999555536
+   },
+   "sum_per_step_ms": 1043.952811519,
+   "module_ms_per_step": 1043.952811519,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 322.5033638155,
+    "wait_ms_per_step": 0.4250932796875162
+   },
+   "slowest_core": {
+    "core": "/device:TPU:2",
+    "per_step_ms": {
+     "all-reduce": 269.5004143315,
+     "all-gather": 53.4799085705,
+     "MXFP4": 131.4935105835,
+     "attention": 4.891595398500001,
+     "glue": 71.2797777005,
+     "copy": 10.185490787500001,
+     "control": 0.8700348090000001,
+     "gap": 667.169075346
+    },
+    "module_ms_per_step": 1208.8698075270001,
+    "collective_wire_ms_per_step": 322.5033638155,
+    "collective_wait_ms_per_step": 0.47695908650001684,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.132457642284,
+   "coverage": 1.9363568205193573,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.8724489037827073,
+   "coverage_ok": true
+  },
+  {
+   "arm": "rank7/prod1024",
+   "files": [
+    "results/2026-12-04-pm0/rank7/xprof/prod1024/plugins/profile/2026_12_04_22_52_17/t1v-n-xxxxxxxx-w-7.xplane.pb"
+   ],
+   "backend": "tpu",
+   "module_re": "_prefill_body",
+   "n_cores": 8,
+   "executions_per_core": 2,
+   "steps_per_execution": 1,
+   "lanes": 1024,
+   "per_step_ms": {
+    "all-reduce": 268.030743672125,
+    "all-gather": 53.579611479187506,
+    "MXFP4": 132.86993001037501,
+    "attention": 4.8906201623125005,
+    "glue": 71.2912550283125,
+    "copy": 10.172377970687501,
+    "control": 0.8714619020000001,
+    "gap": 665.7503643108125
+   },
+   "per_token_ms": {
+    "all-reduce": 0.2617487731173096,
+    "all-gather": 0.05232383933514405,
+    "MXFP4": 0.12975579102575685,
+    "attention": 0.004775996252258301,
+    "glue": 0.06962036623858643,
+    "copy": 0.009933962861999513,
+    "control": 0.0008510370136718751,
+    "gap": 0.6501468401472779
+   },
+   "shares": {
+    "all-reduce": 0.22197965205572062,
+    "all-gather": 0.04437395259396006,
+    "MXFP4": 0.11004118567999328,
+    "attention": 0.004050349400570365,
+    "glue": 0.05904251045603565,
+    "copy": 0.008424634023605574,
+    "control": 0.0007217336606072881,
+    "gap": 0.5513659821295072
+   },
+   "sum_per_step_ms": 1207.4563645358126,
+   "module_ms_per_step": 1207.4563645358126,
+   "collectives": {
+    "per_step": 392.0,
+    "wire_ms_per_step": 321.27296818400004,
+    "wait_ms_per_step": 0.33738696731248297
+   },
+   "slowest_core": {
+    "core": "/device:TPU:6",
+    "per_step_ms": {
+     "all-reduce": 268.134023477,
+     "all-gather": 53.468952399,
+     "MXFP4": 132.865203933,
+     "attention": 4.889791203500001,
+     "glue": 71.28987060600001,
+     "copy": 10.184403215000001,
+     "control": 0.8699909985000001,
+     "gap": 665.8480206235
+    },
+    "module_ms_per_step": 1207.5502564555002,
+    "collective_wire_ms_per_step": 321.27296818400004,
+    "collective_wait_ms_per_step": 0.33000769199998103,
+    "collectives_per_step": 392.0
+   },
+   "slope_ms": 539.0536768328666,
+   "coverage": 2.239955715783354,
+   "coverage_kind": "window coverage: (all categories incl. gap + glue) / slope = module window vs slope; loop entry / n_steps biases it above 1 (review L6)",
+   "explained_coverage": 0.8726677238536664,
+   "coverage_ok": true
+  }
+ ]
+}

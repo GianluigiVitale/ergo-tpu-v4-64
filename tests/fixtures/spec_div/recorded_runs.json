@@ -1,0 +1,1839 @@
+{
+ "_source": "gate-spec_speed.rank0.json / gate-decode_parity.rank0.json of the named pod runs (divergence entries only; extracted 2026-12-04 by track spec-path-parity)",
+ "spec_speed": {
+  "s6-20261203-185206": {
+   "status": "PASS",
+   "fail_reasons": [],
+   "invalid_reasons": [],
+   "spec": {
+    "min_prefix_agree": 8,
+    "excuse_nat": null,
+    "min_agree_cover": null,
+    "excuse_scorer": null,
+    "gating_ctx": [
+     "2k"
+    ],
+    "prefix_rule": null
+   },
+   "ctx_status": {
+    "2k/b1": {
+     "status": "PASS",
+     "fail_reasons": []
+    },
+    "32k/b1": {
+     "status": "FAIL",
+     "fail_reasons": [
+      "32k/b1/B4: spec stream leaves the ordinary greedy stream at median token 3.0 < 8 (DR#27: speed of a different output)"
+     ]
+    }
+   },
+   "groups": [
+    {
+     "name": "2k/b1",
+     "ctx": "2k",
+     "b": 1,
+     "gating": true,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": null,
+        "compared": 277
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 10,
+        "compared": 553
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 100,
+        "compared": 553
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 45,
+        "compared": 553
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 10,
+        "compared": 553
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 100,
+        "compared": 277
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 277
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 277
+       }
+      ]
+     }
+    },
+    {
+     "name": "32k/b1",
+     "ctx": "32k",
+     "b": 1,
+     "gating": false,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 1485
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 3,
+        "compared": 1485
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "s6b-20261203-192659": {
+   "status": "FAIL",
+   "fail_reasons": [
+    "2k/b1/B4: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.07414104882459313 of the overlap < 0.5 (spec emits other tokens)",
+    "2k/b1/B5: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.08318264014466546 of the overlap < 0.5 (spec emits other tokens)",
+    "2k/b1/B7: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.08318264014466546 of the overlap < 0.5 (spec emits other tokens)"
+   ],
+   "invalid_reasons": [],
+   "spec": {
+    "min_prefix_agree": 8,
+    "excuse_nat": 0.1,
+    "min_agree_cover": 0.5,
+    "excuse_scorer": true,
+    "gating_ctx": [
+     "2k"
+    ],
+    "prefix_rule": null
+   },
+   "ctx_status": {
+    "2k/b1": {
+     "status": "FAIL",
+     "fail_reasons": [
+      "2k/b1/B4: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.07414104882459313 of the overlap < 0.5 (spec emits other tokens)",
+      "2k/b1/B5: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.08318264014466546 of the overlap < 0.5 (spec emits other tokens)",
+      "2k/b1/B7: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.08318264014466546 of the overlap < 0.5 (spec emits other tokens)"
+     ]
+    },
+    "32k/b1": {
+     "status": "FAIL",
+     "fail_reasons": [
+      "32k/b1/B4: spec stream leaves the ordinary greedy stream at median token 3.0 < 8 (DR#27: speed of a different output)",
+      "32k/b1/B4: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.007407407407407408 of the overlap < 0.5 (spec emits other tokens)",
+      "32k/b1/B5: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.048484848484848485 of the overlap < 0.5 (spec emits other tokens)",
+      "32k/b1/B7: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 0.1 nat) over a median 0.048484848484848485 of the overlap < 0.5 (spec emits other tokens)"
+     ]
+    }
+   },
+   "groups": [
+    {
+     "name": "2k/b1",
+     "ctx": "2k",
+     "b": 1,
+     "gating": true,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": null,
+        "compared": 277,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 10,
+        "compared": 553,
+        "agree_frac": 0.02531645569620253,
+        "first_unexcused": 41,
+        "cover": 0.07414104882459313,
+        "judged": true,
+        "gap_at_div": 0.031856536865234375
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 100,
+        "compared": 553,
+        "agree_frac": 0.18264014466546113,
+        "first_unexcused": 100,
+        "cover": 0.18083182640144665,
+        "judged": true,
+        "gap_at_div": 1.1908416748046875
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 45,
+        "compared": 553,
+        "agree_frac": 0.09041591320072333,
+        "first_unexcused": 55,
+        "cover": 0.09945750452079566,
+        "judged": true,
+        "gap_at_div": 0.06089019775390625
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 4,
+        "compared": 553,
+        "agree_frac": 0.028933092224231464,
+        "first_unexcused": 15,
+        "cover": 0.027124773960216998,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 5,
+        "compared": 277,
+        "agree_frac": 0.04332129963898917,
+        "first_unexcused": 5,
+        "cover": 0.018050541516245487,
+        "judged": true,
+        "gap_at_div": 0.10422515869140625
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553,
+        "agree_frac": 0.05244122965641953,
+        "first_unexcused": 37,
+        "cover": 0.06690777576853527,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553,
+        "agree_frac": 0.11211573236889692,
+        "first_unexcused": 56,
+        "cover": 0.10126582278481013,
+        "judged": true,
+        "gap_at_div": 1.1568794250488281
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": 46,
+        "cover": 0.08318264014466546,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 73,
+        "compared": 553,
+        "agree_frac": 0.14466546112115733,
+        "first_unexcused": 96,
+        "cover": 0.1735985533453888,
+        "judged": true,
+        "gap_at_div": 0.0592041015625
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 21,
+        "compared": 277,
+        "agree_frac": 0.08303249097472924,
+        "first_unexcused": 21,
+        "cover": 0.07581227436823104,
+        "judged": true,
+        "gap_at_div": 0.22014236450195312
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553,
+        "agree_frac": 0.05244122965641953,
+        "first_unexcused": 37,
+        "cover": 0.06690777576853527,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553,
+        "agree_frac": 0.11211573236889692,
+        "first_unexcused": 56,
+        "cover": 0.10126582278481013,
+        "judged": true,
+        "gap_at_div": 1.1568794250488281
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": 46,
+        "cover": 0.08318264014466546,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 73,
+        "compared": 553,
+        "agree_frac": 0.14466546112115733,
+        "first_unexcused": 96,
+        "cover": 0.1735985533453888,
+        "judged": true,
+        "gap_at_div": 0.0592041015625
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 21,
+        "compared": 277,
+        "agree_frac": 0.08303249097472924,
+        "first_unexcused": 21,
+        "cover": 0.07581227436823104,
+        "judged": true,
+        "gap_at_div": 0.22014236450195312
+       }
+      ]
+     }
+    },
+    {
+     "name": "32k/b1",
+     "ctx": "32k",
+     "b": 1,
+     "gating": false,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 1485,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 3,
+        "compared": 1485,
+        "agree_frac": 0.011447811447811448,
+        "first_unexcused": 11,
+        "cover": 0.007407407407407408,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485,
+        "agree_frac": 0.04983164983164983,
+        "first_unexcused": 72,
+        "cover": 0.048484848484848485,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485,
+        "agree_frac": 0.04983164983164983,
+        "first_unexcused": 72,
+        "cover": 0.048484848484848485,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "s6c-20261203-223204": {
+   "status": "PASS",
+   "fail_reasons": [],
+   "invalid_reasons": [],
+   "spec": {
+    "min_prefix_agree": 8,
+    "excuse_nat": 3.8,
+    "min_agree_cover": 0.5,
+    "excuse_scorer": true,
+    "gating_ctx": [
+     "2k"
+    ],
+    "prefix_rule": null
+   },
+   "ctx_status": {
+    "2k/b1": {
+     "status": "PASS",
+     "fail_reasons": []
+    },
+    "32k/b1": {
+     "status": "FAIL",
+     "fail_reasons": [
+      "32k/b1/B4: spec stream leaves the ordinary greedy stream at median token 3.0 < 8 (DR#27: speed of a different output)",
+      "32k/b1/B4: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 3.8 nat) over a median 0.43434343434343436 of the overlap < 0.5 (spec emits other tokens)"
+     ]
+    }
+   },
+   "groups": [
+    {
+     "name": "2k/b1",
+     "ctx": "2k",
+     "b": 1,
+     "gating": true,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": null,
+        "compared": 277,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 10,
+        "compared": 553,
+        "agree_frac": 0.02531645569620253,
+        "first_unexcused": 441,
+        "cover": 0.7974683544303798,
+        "judged": true,
+        "gap_at_div": 0.031856536865234375
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 100,
+        "compared": 553,
+        "agree_frac": 0.18264014466546113,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 1.1908416748046875
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 45,
+        "compared": 553,
+        "agree_frac": 0.09041591320072333,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.06089019775390625
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 4,
+        "compared": 553,
+        "agree_frac": 0.028933092224231464,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 5,
+        "compared": 277,
+        "agree_frac": 0.04332129963898917,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.10422515869140625
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553,
+        "agree_frac": 0.05244122965641953,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553,
+        "agree_frac": 0.11211573236889692,
+        "first_unexcused": 253,
+        "cover": 0.45750452079566006,
+        "judged": true,
+        "gap_at_div": 1.1568794250488281
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 73,
+        "compared": 553,
+        "agree_frac": 0.14466546112115733,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0592041015625
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 21,
+        "compared": 277,
+        "agree_frac": 0.08303249097472924,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.22014236450195312
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553,
+        "agree_frac": 0.05244122965641953,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553,
+        "agree_frac": 0.11211573236889692,
+        "first_unexcused": 253,
+        "cover": 0.45750452079566006,
+        "judged": true,
+        "gap_at_div": 1.1568794250488281
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 73,
+        "compared": 553,
+        "agree_frac": 0.14466546112115733,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0592041015625
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 21,
+        "compared": 277,
+        "agree_frac": 0.08303249097472924,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.22014236450195312
+       }
+      ]
+     }
+    },
+    {
+     "name": "32k/b1",
+     "ctx": "32k",
+     "b": 1,
+     "gating": false,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 1485,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 3,
+        "compared": 1485,
+        "agree_frac": 0.011447811447811448,
+        "first_unexcused": 645,
+        "cover": 0.43434343434343436,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485,
+        "agree_frac": 0.04983164983164983,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485,
+        "agree_frac": 0.04983164983164983,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "kctx-20261204-005113": {
+   "status": "PASS",
+   "fail_reasons": [],
+   "invalid_reasons": [],
+   "spec": {
+    "min_prefix_agree": 8,
+    "excuse_nat": 3.8,
+    "min_agree_cover": 0.5,
+    "excuse_scorer": true,
+    "gating_ctx": [
+     "2k"
+    ],
+    "prefix_rule": null
+   },
+   "ctx_status": {
+    "2k/b1": {
+     "status": "PASS",
+     "fail_reasons": []
+    },
+    "32k/b1": {
+     "status": "FAIL",
+     "fail_reasons": [
+      "32k/b1/B4: spec stream leaves the ordinary greedy stream at median token 3.0 < 8 (DR#27: speed of a different output)",
+      "32k/b1/B4: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 3.8 nat) over a median 0.43434343434343436 of the overlap < 0.5 (spec emits other tokens)"
+     ]
+    }
+   },
+   "groups": [
+    {
+     "name": "2k/b1",
+     "ctx": "2k",
+     "b": 1,
+     "gating": true,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": null,
+        "compared": 277,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 10,
+        "compared": 553,
+        "agree_frac": 0.02531645569620253,
+        "first_unexcused": 441,
+        "cover": 0.7974683544303798,
+        "judged": true,
+        "gap_at_div": 0.031856536865234375
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 100,
+        "compared": 553,
+        "agree_frac": 0.18264014466546113,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 1.1908416748046875
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 45,
+        "compared": 553,
+        "agree_frac": 0.09041591320072333,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.06089019775390625
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 4,
+        "compared": 553,
+        "agree_frac": 0.028933092224231464,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 5,
+        "compared": 277,
+        "agree_frac": 0.04332129963898917,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.10422515869140625
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553,
+        "agree_frac": 0.05244122965641953,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553,
+        "agree_frac": 0.11211573236889692,
+        "first_unexcused": 253,
+        "cover": 0.45750452079566006,
+        "judged": true,
+        "gap_at_div": 1.1568794250488281
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 73,
+        "compared": 553,
+        "agree_frac": 0.14466546112115733,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0592041015625
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 21,
+        "compared": 277,
+        "agree_frac": 0.08303249097472924,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.22014236450195312
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 24,
+        "compared": 553,
+        "agree_frac": 0.05244122965641953,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 56,
+        "compared": 553,
+        "agree_frac": 0.11211573236889692,
+        "first_unexcused": 253,
+        "cover": 0.45750452079566006,
+        "judged": true,
+        "gap_at_div": 1.1568794250488281
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 73,
+        "compared": 553,
+        "agree_frac": 0.14466546112115733,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0592041015625
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 21,
+        "compared": 277,
+        "agree_frac": 0.08303249097472924,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.22014236450195312
+       }
+      ]
+     }
+    },
+    {
+     "name": "32k/b1",
+     "ctx": "32k",
+     "b": 1,
+     "gating": false,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 1485,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 3,
+        "compared": 1485,
+        "agree_frac": 0.011447811447811448,
+        "first_unexcused": 645,
+        "cover": 0.43434343434343436,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485,
+        "agree_frac": 0.04983164983164983,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 63,
+        "compared": 1485,
+        "agree_frac": 0.04983164983164983,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "prod1-20261204-021000": {
+   "status": "FAIL",
+   "fail_reasons": [
+    "2k/b1/B4: spec stream leaves the ordinary greedy stream at median token 7.0 < 8 (DR#27: speed of a different output)"
+   ],
+   "invalid_reasons": [],
+   "spec": {
+    "min_prefix_agree": 8,
+    "excuse_nat": 3.8,
+    "min_agree_cover": 0.5,
+    "excuse_scorer": true,
+    "gating_ctx": [
+     "2k"
+    ],
+    "prefix_rule": null
+   },
+   "ctx_status": {
+    "2k/b1": {
+     "status": "FAIL",
+     "fail_reasons": [
+      "2k/b1/B4: spec stream leaves the ordinary greedy stream at median token 7.0 < 8 (DR#27: speed of a different output)"
+     ]
+    },
+    "32k/b1": {
+     "status": "FAIL",
+     "fail_reasons": [
+      "32k/b1/B5: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 3.8 nat) over a median 0.23045822102425875 of the overlap < 0.5 (spec emits other tokens)",
+      "32k/b1/B7: spec stream agrees with the ordinary greedy stream (up to the first divergence not excused by a near tie < 3.8 nat) over a median 0.23076923076923078 of the overlap < 0.5 (spec emits other tokens)"
+     ]
+    }
+   },
+   "groups": [
+    {
+     "name": "2k/b1",
+     "ctx": "2k",
+     "b": 1,
+     "gating": true,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": null,
+        "compared": 553,
+        "agree_frac": 1.0
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": null,
+        "compared": 277,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 26,
+        "compared": 553,
+        "agree_frac": 0.16636528028933092,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.20114898681640625
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 7,
+        "compared": 553,
+        "agree_frac": 0.027124773960216998,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 7,
+        "compared": 553,
+        "agree_frac": 0.018083182640144666,
+        "first_unexcused": 420,
+        "cover": 0.759493670886076,
+        "judged": true,
+        "gap_at_div": 0.017688751220703125
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 124,
+        "compared": 553,
+        "agree_frac": 0.26763110307414106,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.08636093139648438
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 3,
+        "compared": 277,
+        "agree_frac": 0.05415162454873646,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 6,
+        "compared": 553,
+        "agree_frac": 0.034358047016274866,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.6804237365722656
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 10,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.06329113924050633,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.3259468078613281
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 124,
+        "compared": 553,
+        "agree_frac": 0.26582278481012656,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.08636093139648438
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 3,
+        "compared": 277,
+        "agree_frac": 0.032490974729241874,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 6,
+        "compared": 553,
+        "agree_frac": 0.034358047016274866,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.6804237365722656
+       },
+       {
+        "setup": 2,
+        "prompt": 1,
+        "lane": 0,
+        "first_div": 10,
+        "compared": 553,
+        "agree_frac": 0.0705244122965642,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       },
+       {
+        "setup": 3,
+        "prompt": 2,
+        "lane": 0,
+        "first_div": 34,
+        "compared": 553,
+        "agree_frac": 0.06329113924050633,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.3259468078613281
+       },
+       {
+        "setup": 4,
+        "prompt": 3,
+        "lane": 0,
+        "first_div": 124,
+        "compared": 553,
+        "agree_frac": 0.26582278481012656,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.08636093139648438
+       },
+       {
+        "setup": 5,
+        "prompt": 4,
+        "lane": 0,
+        "first_div": 3,
+        "compared": 277,
+        "agree_frac": 0.032490974729241874,
+        "first_unexcused": null,
+        "cover": 1.0,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ]
+     }
+    },
+    {
+     "name": "32k/b1",
+     "ctx": "32k",
+     "b": 1,
+     "gating": false,
+     "divergence": {
+      "A2": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": null,
+        "compared": 1485,
+        "agree_frac": 1.0
+       }
+      ],
+      "B4": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 11,
+        "compared": 1485,
+        "agree_frac": 0.019528619528619527,
+        "first_unexcused": 1103,
+        "cover": 0.7427609427609427,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B5": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 11,
+        "compared": 1484,
+        "agree_frac": 0.024932614555256066,
+        "first_unexcused": 342,
+        "cover": 0.23045822102425875,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ],
+      "B7": [
+       {
+        "setup": 1,
+        "prompt": 0,
+        "lane": 0,
+        "first_div": 11,
+        "compared": 1482,
+        "agree_frac": 0.024291497975708502,
+        "first_unexcused": 342,
+        "cover": 0.23076923076923078,
+        "judged": true,
+        "gap_at_div": 0.0
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "decode_parity": {
+  "dp-rsB-20261203-215727": {
+   "batched_vs_solo": [
+    {
+     "lane": 0,
+     "first_diff": 17,
+     "gap": 2.0149917602539062
+    },
+    {
+     "lane": 1,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 2,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 3,
+     "first_diff": 9,
+     "gap": 0.24677658081054688
+    },
+    {
+     "lane": 4,
+     "first_diff": 16,
+     "gap": 0.17182159423828125
+    },
+    {
+     "lane": 5,
+     "first_diff": 4,
+     "gap": 0.001026153564453125
+    },
+    {
+     "lane": 6,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 7,
+     "first_diff": 44,
+     "gap": 1.8553276062011719
+    },
+    {
+     "lane": 8,
+     "first_diff": 33,
+     "gap": 1.9278068542480469
+    },
+    {
+     "lane": 9,
+     "first_diff": 20,
+     "gap": 0.98284912109375
+    },
+    {
+     "lane": 10,
+     "first_diff": 32,
+     "gap": 0.09428024291992188
+    },
+    {
+     "lane": 11,
+     "first_diff": 16,
+     "gap": 0.150848388671875
+    },
+    {
+     "lane": 12,
+     "first_diff": 12,
+     "gap": 1.0538864135742188
+    },
+    {
+     "lane": 13,
+     "first_diff": 21,
+     "gap": 0.5246925354003906
+    },
+    {
+     "lane": 14,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 15,
+     "first_diff": 23,
+     "gap": 0.19861984252929688
+    }
+   ],
+   "prompt_lens": [
+    65,
+    480,
+    600,
+    1000,
+    1030,
+    1250,
+    2100,
+    66
+   ],
+   "n_new": 64
+  },
+  "dp-ho24-20261203-224633": {
+   "batched_vs_solo": [
+    {
+     "lane": 0,
+     "first_diff": 5,
+     "gap": 1.70330810546875
+    },
+    {
+     "lane": 1,
+     "first_diff": 32,
+     "gap": 1.7355079650878906
+    },
+    {
+     "lane": 2,
+     "first_diff": 14,
+     "gap": 0.70501708984375
+    },
+    {
+     "lane": 3,
+     "first_diff": 20,
+     "gap": 0.6016387939453125
+    },
+    {
+     "lane": 4,
+     "first_diff": 7,
+     "gap": 0.4018440246582031
+    },
+    {
+     "lane": 5,
+     "first_diff": 18,
+     "gap": 0.15572738647460938
+    },
+    {
+     "lane": 6,
+     "first_diff": 12,
+     "gap": 0.6401443481445312
+    },
+    {
+     "lane": 7,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 8,
+     "first_diff": 37,
+     "gap": 0.08257675170898438
+    },
+    {
+     "lane": 9,
+     "first_diff": 1,
+     "gap": 2.337047576904297
+    },
+    {
+     "lane": 10,
+     "first_diff": 14,
+     "gap": 0.70501708984375
+    },
+    {
+     "lane": 11,
+     "first_diff": 33,
+     "gap": 1.6348342895507812
+    },
+    {
+     "lane": 12,
+     "first_diff": 7,
+     "gap": 0.4018440246582031
+    },
+    {
+     "lane": 13,
+     "first_diff": 60,
+     "gap": 2.3188819885253906
+    },
+    {
+     "lane": 14,
+     "first_diff": 61,
+     "gap": 0.7723808288574219
+    },
+    {
+     "lane": 15,
+     "first_diff": 10,
+     "gap": 0.5656967163085938
+    }
+   ],
+   "prompt_lens": [
+    34,
+    480,
+    600,
+    1000,
+    1030,
+    1250,
+    2100,
+    35
+   ],
+   "n_new": 64
+  },
+  "dp-rsC-20261204-003126": {
+   "batched_vs_solo": [
+    {
+     "lane": 0,
+     "first_diff": 17,
+     "gap": 2.0149917602539062
+    },
+    {
+     "lane": 1,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 2,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 3,
+     "first_diff": 9,
+     "gap": 0.24677658081054688
+    },
+    {
+     "lane": 4,
+     "first_diff": 16,
+     "gap": 0.17182159423828125
+    },
+    {
+     "lane": 5,
+     "first_diff": 4,
+     "gap": 0.001026153564453125
+    },
+    {
+     "lane": 6,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 7,
+     "first_diff": 44,
+     "gap": 1.8553276062011719
+    },
+    {
+     "lane": 8,
+     "first_diff": 33,
+     "gap": 1.9278068542480469
+    },
+    {
+     "lane": 9,
+     "first_diff": 20,
+     "gap": 0.98284912109375
+    },
+    {
+     "lane": 10,
+     "first_diff": 32,
+     "gap": 0.09428024291992188
+    },
+    {
+     "lane": 11,
+     "first_diff": 16,
+     "gap": 0.150848388671875
+    },
+    {
+     "lane": 12,
+     "first_diff": 12,
+     "gap": 1.0538864135742188
+    },
+    {
+     "lane": 13,
+     "first_diff": 21,
+     "gap": 0.5246925354003906
+    },
+    {
+     "lane": 14,
+     "first_diff": null,
+     "gap": null
+    },
+    {
+     "lane": 15,
+     "first_diff": 23,
+     "gap": 0.19861984252929688
+    }
+   ],
+   "prompt_lens": [
+    65,
+    480,
+    600,
+    1000,
+    1030,
+    1250,
+    2100,
+    66
+   ],
+   "n_new": 64
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "config": "tests.model.helpers.tiny_config(tiny_dict(4))",
+ "jax": "0.11.2",
+ "flags_off_config": "tests.model.helpers.tiny_config(tiny_dict(4), **GLUE_OFF, **ROPE_OFF)",
+ "spec_pin_config": "tests.model.helpers.tiny_config(tiny_dict(4), **GLUE_OFF)",
+ "rope_off_config": "tests.model.helpers.tiny_config(tiny_dict(4), **ROPE_OFF)",
+ "exact_sampler_config": "tests.model.helpers.tiny_config(tiny_dict(4), sample_candidates_per_chip=4, **GLUE_OFF, **ROPE_OFF)",
+ "exact_sampler_default_config": "tests.model.helpers.tiny_config(tiny_dict(4), sample_candidates_per_chip=4)",
+ "sha256": {
+  "decode[1]": "3c732c0a2be9a0430b4b2b8358dcc5e8b694bfa2b0b48f537adad6d9f3283d59",
+  "decode[4]": "7202e2f3c538a85e5f8c9152100fe737fa4ad79f81ff88799400560e09ec38b1",
+  "prefill[32]": "8ef5f6a5dca28f6d1cbe15f8734e0495ca2c60eee4097955e1fff1e3f0daeab9",
+  "prefill[64]": "2a6db429db09dba725a8b59ddba4fb804b3777dd142517edefacb4e50ec239ad"
+ },
+ "recorded_at_commit": "11b76e4ec699fa87a35d90a8c3ef868ccb34ef20",
+ "extra_sha256": {
+  "check_replicas": "14426a455b58a8f546d91fbb2c2a268c07f9333be07a6d8e5efbdfbeb1e37b35",
+  "score[32]": "380893c463954d4e507cfcb66f732b2abad72c4d8e425b74058333f216d068ac"
+ },
+ "extra_recorded_at_commit": "11b76e4ec699fa87a35d90a8c3ef868ccb34ef20",
+ "flags_off_sha256": {
+  "decode[1]": "54efdf9cf34a469d70804f9df3811d5921345fa27cc34ebf37042585d1b8c888",
+  "decode[4]": "de2a910d5bb27138aad65defd8689e82af46cf71c351c4dc9da88bd2c8f92344",
+  "prefill[32]": "c12c7d8420ebc43100c3aa411a296e94772f084f8268796dd2d20f54f7773c83",
+  "prefill[64]": "e76efad6769e510e79765adca6581cf2949d27255c84972e164fc1ed4c447ba7"
+ },
+ "flags_off_recorded_at_commit": "b4169f180d7079eb468218728aaa462b753fc472",
+ "flags_off_extra_sha256": {
+  "check_replicas": "3b12e3120c782303a84d3785c299a5eada29eda156d92700c0d1c9916b3142bd",
+  "score[32]": "e708dcdd57e8ad795f48a5adc8d2eaa12861f0eee1288b94b025a2791e20bb16"
+ },
+ "flags_off_extra_recorded_at_commit": "b4169f180d7079eb468218728aaa462b753fc472",
+ "spec_pin_sha256": {
+  "decode[1]": "eeb8e6e4a5a628bad9527561dbdf999bef1b2b023e920ae9a6b1f05c97716bf7",
+  "decode[4]": "bb10c1321857e2ba78364dd091ccbfc6d81e2c310c3d84420bffe557201fe0b0",
+  "prefill[32]": "28abebbd73978fd33722394a681099cce68e7e5b6e3983a528b8ad47473c32db",
+  "prefill[64]": "056fdc269570b5cad590585298178e992556200d2317995972ce4832a6758581"
+ },
+ "spec_pin_recorded_at_commit": "25ca5c56aaf14f83175eb53811757c875b24dce3",
+ "spec_pin_extra_sha256": {
+  "check_replicas": "a182ac81b73bf21c23348b5153756d01c6cc171f37ccfc1244c44a94987c6cf7",
+  "score[32]": "380893c463954d4e507cfcb66f732b2abad72c4d8e425b74058333f216d068ac"
+ },
+ "spec_pin_extra_recorded_at_commit": "25ca5c56aaf14f83175eb53811757c875b24dce3",
+ "rope_off_sha256": {
+  "decode[1]": "f7d6aee73746bf3e53eda9cacefea67e1208610edadb6dace10774a6bda19f2e",
+  "decode[4]": "0a5185ec700a316fb7d67ffc69feb532cac65893de23b4a56ae645e3a4d92913",
+  "prefill[32]": "04a02aa9ff1206e7f09ac097be441eda59266dd4b6ef00f324d818503f389663",
+  "prefill[64]": "85e5a4ab62bcfecf6a8ac104505679b5bb18a86791835c1caf1577f78496b1db"
+ },
+ "rope_off_recorded_at_commit": "ce57c8cdb8ae27ec8caa14837daf9b8665c38123",
+ "rope_off_extra_sha256": {
+  "check_replicas": "b89481b132141265f3815efa6f3a090208d1a38bdaa8660e41a8b067aa9f9f6e",
+  "score[32]": "e708dcdd57e8ad795f48a5adc8d2eaa12861f0eee1288b94b025a2791e20bb16"
+ },
+ "rope_off_extra_recorded_at_commit": "ce57c8cdb8ae27ec8caa14837daf9b8665c38123",
+ "exact_sampler_sha256": {
+  "decode[1]": "df7e3c21e5263b4848382e148d6a85011610afe7c4b4cb90653d330e35294627",
+  "decode[4]": "b4f73970182fd851eee13b5b6e2dc0d0748fd8d8c3d1625229bd8744254c3d5d",
+  "prefill[32]": "93fb62673ebfe5427ff6a087af3d29b63a4b620e06994a279cffa054ca631eea",
+  "prefill[64]": "ad89accdfd66a7f5de0c50999454c2fed92ba35ad0ac1c44b8f9c9d890384838"
+ },
+ "exact_sampler_recorded_at_commit": "03503e03e190fa818ebf9519cdd6b07f8f457221",
+ "exact_sampler_default_sha256": {
+  "decode[1]": "262e7fd25961f5e02db31627a80a79c509bdff189623857ac0b417c3fa989334",
+  "decode[4]": "ab872da67dc477a05670f3dbf26e82b8b21a5af75b5e1132c5a09cc6ddfd822e",
+  "prefill[32]": "b7f53220771b7932ae88e0f9fbbc72fdb1ce60da94486db76316a96e36f6f883",
+  "prefill[64]": "5e4f0ed649732670e1d5e4d57ec193f73874df9e5e9dc2e049ca1fb7cfee6627"
+ },
+ "exact_sampler_default_recorded_at_commit": "11b76e4ec699fa87a35d90a8c3ef868ccb34ef20"
+}
